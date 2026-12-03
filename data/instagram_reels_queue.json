@@ -1478,9 +1478,13 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-hydrogen/antigravity_hydrogen_v2.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-hydrogen/antigravity_hydrogen_cover.jpg?v=1",
     "containerId": "17915225934570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": false,
     "manifest": "data/reels/2026-12-03-antigravity-hydrogen.json",
-    "createdAt": "2026-12-03T12:02:39.095Z"
+    "createdAt": "2026-12-03T12:02:39.095Z",
+    "attempts": 1,
+    "publishedMediaId": "18170677369484350",
+    "permalink": "https://www.instagram.com/reel/DgfFUUhRmJO/",
+    "publishedAt": "2026-12-03T12:03:06.808Z"
   }
 ]
