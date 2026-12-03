@@ -1465,5 +1465,22 @@
     "createdAt": "2026-11-27T06:09:39.623Z",
     "attempts": 3,
     "lastError": "Cancelled on purpose 27 Nov: duplicate. This reel is already on Instagram from his phone (12 Nov, DfpQwVfyja2). Never publish."
+  },
+  {
+    "id": 56,
+    "title": "ANTIGRAVITY HYDROGEN: Jio plan for Antigravity is over; Gemini 3.8 Flash left the free plan, free now runs on Gemini 4 Hydrogen; Neon and Carbon need Paid Pro or Ultra; in his testing Hydrogen is close to Claude Sonnet 5.5",
+    "caption": "Antigravity's Jio plan is over. Here's what you get for free now ⚛️👇\n\nGemini 3.8 Flash is gone from the free plan. The free plan now runs on Gemini 4 Hydrogen.\n\n⚛️ Hydrogen: on every plan, including Free\n🔒 Neon and Carbon: only on Paid Pro and Ultra\n\nIn my own testing, Hydrogen feels close to Claude Sonnet 5.5, and near Opus 5.5 on some tasks. It can even help edit videos.\n\nTry it and tell me in the comments how it did for you 👇\n\nSource: antigravity.google/docs/models\n\n#Reels #Antigravity #Gemini #GoogleAI #AITools #ClaudeAI",
+    "scheduledTimeIST": "03-12-2026 17:31:00 IST",
+    "scheduledDate": "03-12-2026",
+    "scheduledTime": "17:31:00",
+    "localVideoPath": "data/shorts/antigravity_hydrogen_v2.mp4",
+    "localCoverPath": "data/shorts/antigravity_hydrogen_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-hydrogen/antigravity_hydrogen_v2.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-hydrogen/antigravity_hydrogen_cover.jpg?v=1",
+    "containerId": "17915225934570332",
+    "status": "READY_TO_PUBLISH",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-03-antigravity-hydrogen.json",
+    "createdAt": "2026-12-03T12:02:39.095Z"
   }
 ]
