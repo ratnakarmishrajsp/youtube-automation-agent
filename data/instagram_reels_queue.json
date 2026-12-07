@@ -1499,9 +1499,13 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-video-skill/antigravity_video_skill_v1.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-antigravity-video-skill/antigravity_video_skill_cover.jpg?v=1",
     "containerId": "17915808222570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": false,
     "manifest": "data/reels/2026-12-06-antigravity-video-skill.json",
-    "createdAt": "2026-12-07T06:00:17.671Z"
+    "createdAt": "2026-12-07T06:00:17.671Z",
+    "attempts": 1,
+    "publishedMediaId": "17900740779682760",
+    "permalink": "https://www.instagram.com/reel/DgovB4BhqiH/",
+    "publishedAt": "2026-12-07T06:00:40.120Z"
   }
 ]
