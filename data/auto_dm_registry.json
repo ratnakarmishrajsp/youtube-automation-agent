@@ -864,5 +864,24 @@
     "lang": "en",
     "resourceLabel": "My services page",
     "services": false
+  },
+  {
+    "queueId": 57,
+    "title": "ANTIGRAVITY VIDEO SKILL: Antigravity free plan (Gemini 4 Hydrogen) makes 40-50 min videos with Gemini TTS voice, its own edit and animations, and auto-uploads to YouTube; comment ANTIGRAVITY for the skill file",
+    "keywords": [
+      "antigravity",
+      "link"
+    ],
+    "youtubeUrl": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/antigravity-long-video-skill",
+    "followGate": "all",
+    "pdfSlug": "antigravity-long-video-skill",
+    "pdfTitle": "Long Video Autopilot: Antigravity Skill",
+    "dmMessage": null,
+    "replyComment": "Sent you a DM! Check your inbox 📩",
+    "lang": "en",
+    "resourceLabel": "The full Antigravity skill file: script, Gemini voice, edit, YouTube upload (download + setup guide)",
+    "mediaId": "17900740779682760",
+    "permalink": "https://www.instagram.com/reel/DgovB4BhqiH/",
+    "publishedAt": "2026-12-07T06:00:40.120Z"
   }
 ]
