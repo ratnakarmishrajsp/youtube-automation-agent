@@ -1,0 +1,47 @@
+{
+  "title": "How UPI changed money in India",
+  "voice": "Charon",
+  "music": "music.mp3",
+  "musicVolume": 0.07,
+  "theme": { "accent": "#facc15", "glow": "#3b82f6" },
+  "youtube": {
+    "title": "How UPI Changed Money in India (Full Story)",
+    "description": "The full story of UPI: where it came from, how it works and what comes next.\n\nSources: see the links below.",
+    "tags": ["UPI", "India", "Digital Payments", "Fintech", "Explained"],
+    "categoryId": "27",
+    "language": "hi",
+    "thumbnail": "thumbnail.jpg"
+  },
+  "chapters": [
+    {
+      "title": "The hook",
+      "scenes": [
+        {
+          "say": "आज भारत में चाय वाले से लेकर बड़े शोरूम तक, हर जगह एक ही चीज़ चलती है। एक QR कोड। लेकिन ये सब इतनी जल्दी कैसे हुआ?",
+          "visual": { "type": "title", "kicker": "The full story", "title": "How UPI changed money in India" }
+        },
+        {
+          "say": "इस वीडियो में हम तीन चीज़ें समझेंगे। UPI कहाँ से आया, ये काम कैसे करता है, और आगे क्या होने वाला है।",
+          "visual": { "type": "points", "heading": "In this video", "points": ["Where UPI came from", "How it really works", "What comes next"] }
+        }
+      ]
+    },
+    {
+      "title": "Where it came from",
+      "scenes": [
+        {
+          "say": "कहानी शुरू होती है एक ऐसे देश से, जहाँ ज़्यादातर लोग कैश में लेन-देन करते थे।",
+          "visual": { "type": "image", "src": "images/cash.jpg", "caption": "A cash-first country" }
+        },
+        {
+          "say": "और फिर एक लाइन आई, जिसने सब बदल दिया।",
+          "visual": { "type": "quote", "text": "Send money as easily as you send a message." }
+        },
+        {
+          "say": "Write every number in the say text the way it is spoken, and put the same number on screen.",
+          "visual": { "type": "number", "value": "10x", "label": "Put a real number from research.md here" }
+        }
+      ]
+    }
+  ]
+}
