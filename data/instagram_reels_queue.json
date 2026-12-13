@@ -1507,5 +1507,43 @@
     "publishedMediaId": "17900740779682760",
     "permalink": "https://www.instagram.com/reel/DgovB4BhqiH/",
     "publishedAt": "2026-12-07T06:00:40.120Z"
+  },
+  {
+    "id": 58,
+    "title": "META ADS NO AI: Stop running Meta Ads campaigns through Claude or Antigravity (API limits vs native Ads Manager Image-to-Video and Multiple Creatives)",
+    "caption": "Stop running Meta Ads campaigns through Claude or Antigravity ❌\n\nUse AI tools to read your ad data, manage your website, or build landing pages. Just do not let them create your campaigns.\n\nHere is why:\n⚠️ The Meta API leaves out native Ads Manager features\n🎬 Facebook now lets you turn product images directly into video ads\n🎨 Generate multiple ad creatives from a single product photo inside Ads Manager\n\nClaude cannot access these native tools via API. Launch your campaigns directly inside Meta Ads Manager.\n\n#Reels #MetaAds #FacebookAds #DigitalMarketing #AIMarketing #EcommerceIndia",
+    "scheduledTimeIST": "10-12-2026 17:35:00 IST",
+    "scheduledDate": "10-12-2026",
+    "scheduledTime": "17:35:00",
+    "localVideoPath": "data/shorts/meta_ads_no_ai_v1.mp4",
+    "localCoverPath": "data/shorts/meta_ads_no_ai_cover.jpg",
+    "videoUrl": "https://storage.filebin.net/filebin/9d4fd306967952e9d8b05ddb55aef1bd05bffa6ed2837dc39a68d106773c4959?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=GK352fd2505074fc9dde7fd2cb%2F20261210%2Fhel1-dc4%2Fs3%2Faws4_request&X-Amz-Date=20261210T120658Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&request-id=6580820123391835008&response-cache-control=max-age%3D900&response-content-disposition=inline%3B%20filename%3D%22meta_ads_no_ai_v1.mp4%22&response-content-type=video%2Fmp4&x-id=GetObject&X-Amz-Signature=53e65100a9229cbb693b32f19ed04dd641fe08500987ba21a2d66d84fe048ae1",
+    "coverUrl": "https://storage.filebin.net/filebin/7a04a9a8f529fb53319b49b8c3d83d18d83026704ddf0fe3776026c01adc989d?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=GK352fd2505074fc9dde7fd2cb%2F20261210%2Fhel1-dc4%2Fs3%2Faws4_request&X-Amz-Date=20261210T120748Z&X-Amz-Expires=900&X-Amz-SignedHeaders=host&request-id=6436355163946966219&response-cache-control=max-age%3D900&response-content-disposition=inline%3B%20filename%3D%22meta_ads_no_ai_cover.jpg%22&response-content-type=image%2Fjpeg&x-id=GetObject&X-Amz-Signature=c409b0e94e2f10564246014157c9b91fa35922ee57fb7afe35596cbd2384903a",
+    "containerId": "17916223302570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-10-meta-ads-no-ai.json",
+    "createdAt": "2026-12-10T12:08:44.858Z",
+    "attempts": 1,
+    "publishedMediaId": "18000626453868278",
+    "permalink": "https://www.instagram.com/reel/DgxHi8NBoKr/",
+    "publishedAt": "2026-12-10T12:09:16.185Z"
+  },
+  {
+    "id": 59,
+    "title": "DEMONETIZATION: thousands of AI YouTube channels demonetized; 3 reasons (generic one-template content, same editing style like stickman, copy-paste AI script + AI voice); fix = authenticity, your own point of view and talk",
+    "caption": "Thousands of AI channels just got demonetized on YouTube ❌\n\nIf your channel runs on AI, check these 3 mistakes:\n\n1️⃣ Generic content: one template, only the topic changes\n2️⃣ The same editing style in every video (like the stickman trend)\n3️⃣ A copy-paste AI script with a generated voice and no human effort\n\nThe fix is authenticity. Add your own point of view and talk to your audience in your own words. That is what gets monetized.\n\nIs your channel safe? Tell me in the comments 👇\n\n#Reels #YouTube #Demonetization #AIContent #YouTubeTips #ContentCreator",
+    "scheduledTimeIST": "13-12-2026 15:32:00 IST",
+    "scheduledDate": "13-12-2026",
+    "scheduledTime": "15:32:00",
+    "localVideoPath": "data/shorts/demonetization_v1.mp4",
+    "localCoverPath": "data/shorts/demonetization_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-demonetization/demonetization_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-demonetization/demonetization_cover.jpg?v=1",
+    "containerId": "17916645069570332",
+    "status": "READY_TO_PUBLISH",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-13-demonetization.json",
+    "createdAt": "2026-12-13T10:03:27.494Z"
   }
 ]
