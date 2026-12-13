@@ -1541,9 +1541,13 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-demonetization/demonetization_v1.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-demonetization/demonetization_cover.jpg?v=1",
     "containerId": "17916645069570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": false,
     "manifest": "data/reels/2026-12-13-demonetization.json",
-    "createdAt": "2026-12-13T10:03:27.494Z"
+    "createdAt": "2026-12-13T10:03:27.494Z",
+    "attempts": 1,
+    "publishedMediaId": "17915650101579403",
+    "permalink": "https://www.instagram.com/reel/Dg4nm7WTkQe/",
+    "publishedAt": "2026-12-13T10:03:53.147Z"
   }
 ]
