@@ -1562,9 +1562,13 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-copycat-free/copycat_v2.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-copycat-free/copycat_cover.jpg?v=1",
     "containerId": "17916780051570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": true,
     "manifest": "data/reels/2026-12-14-copycat-free.json",
-    "createdAt": "2026-12-14T08:39:08.074Z"
+    "createdAt": "2026-12-14T08:39:08.074Z",
+    "attempts": 1,
+    "publishedMediaId": "18035656694863084",
+    "permalink": "https://www.instagram.com/reel/Dg7CxayvdX6/",
+    "publishedAt": "2026-12-14T08:39:33.766Z"
   }
 ]
