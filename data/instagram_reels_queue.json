@@ -1549,5 +1549,22 @@
     "publishedMediaId": "17915650101579403",
     "permalink": "https://www.instagram.com/reel/Dg4nm7WTkQe/",
     "publishedAt": "2026-12-13T10:03:53.147Z"
+  },
+  {
+    "id": 60,
+    "title": "NOTHING IS FREE: no AI tool is free; the free plan is the cheese in the trap; in his village a mobile shop costs Rs 5-10 lakh, an online business costs $20 a month; learn to spend it (re-upload in full quality, his phone upload lost quality)",
+    "caption": "Free AI tools won't build your business. Nothing online is free 🪤\n\nEveryone says \"just use the free version\" of ChatGPT, Claude or Gemini. But the free plan never builds anything real for you.\n\nThe \"free\" is the cheese in the trap. Your time and your results are the price.\n\nIn my village, opening a small mobile shop costs ₹5–10 lakh. Your online business costs $20 a month for a paid AI plan.\n\nThat's not an expense. That's an investment in your business. Learn to spend it 💸\n\nFree or paid AI: which one are you using? Tell me in the comments 👇\n\n#Reels #AITools #ChatGPT #ClaudeAI #OnlineBusiness #DigitalMarketing",
+    "scheduledTimeIST": "14-12-2026 14:08:00 IST",
+    "scheduledDate": "14-12-2026",
+    "scheduledTime": "14:08:00",
+    "localVideoPath": "data/shorts/copycat_v2.mp4",
+    "localCoverPath": "data/shorts/copycat_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-copycat-free/copycat_v2.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-copycat-free/copycat_cover.jpg?v=1",
+    "containerId": "17916780051570332",
+    "status": "READY_TO_PUBLISH",
+    "isAiGenerated": true,
+    "manifest": "data/reels/2026-12-14-copycat-free.json",
+    "createdAt": "2026-12-14T08:39:08.074Z"
   }
 ]
