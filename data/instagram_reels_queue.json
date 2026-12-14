@@ -1570,5 +1570,39 @@
     "publishedMediaId": "18035656694863084",
     "permalink": "https://www.instagram.com/reel/Dg7CxayvdX6/",
     "publishedAt": "2026-12-14T08:39:33.766Z"
+  },
+  {
+    "id": 61,
+    "title": "META ADS LEAD QUALITY: junk leads fixed by 3 things: creative (primary text + video are your targeting now), lead ad together with a website (call / WhatsApp / form), and time (Meta Ads + WhatsApp connected, Meta learns)",
+    "caption": "Your Meta Ads leads are junk? It's not your targeting 👇\n\nLead quality today comes from 3 things:\n\n1️⃣ Creative: your video and primary text ARE your targeting now\n2️⃣ Website: run your lead ad with a website. People who check your site, then call, WhatsApp or fill the form are serious buyers\n3️⃣ Time: Meta Ads and WhatsApp are connected. Meta learns how your customers chat, and your leads improve\n\n🔥 Comment \"LEADS\" and I'll DM you the full guide 📩\n(DMs go to followers only, so follow first)\n\n💼 Want it done for you? ratnakarmishra.in/services\n\n#Reels #MetaAds #LeadGeneration #FacebookAds #DigitalMarketing #WhatsAppMarketing",
+    "scheduledTimeIST": "14-12-2026 18:46:00 IST",
+    "scheduledDate": "14-12-2026",
+    "scheduledTime": "18:46:00",
+    "localVideoPath": "data/shorts/leads_quality_v2.mp4",
+    "localCoverPath": "data/shorts/leads_quality_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-meta-ads-lead-quality/leads_quality_v2.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-meta-ads-lead-quality/leads_quality_cover.jpg?v=1",
+    "containerId": "17916817233570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "dm": {
+      "keyword": "LEADS",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/meta-ads-lead-quality",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "Full guide: fix junk Meta Ads leads (creative, website, time)",
+      "pdf": {
+        "source": "data/shorts/leads_quality_v2.mp4",
+        "slug": "meta-ads-lead-quality",
+        "title": "Why your Meta Ads leads are junk",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-14-meta-ads-lead-quality.json",
+    "createdAt": "2026-12-14T13:17:30.916Z",
+    "attempts": 1,
+    "publishedMediaId": "18040016318909933",
+    "permalink": "https://www.instagram.com/reel/Dg7imXgxG9_/",
+    "publishedAt": "2026-12-14T13:17:47.981Z"
   }
 ]
