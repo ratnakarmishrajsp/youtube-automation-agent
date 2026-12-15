@@ -1625,5 +1625,26 @@
     "publishedMediaId": "18019889861977983",
     "permalink": "https://www.instagram.com/reel/Dg9JWTdhHoh/",
     "publishedAt": "2026-12-15T04:15:21.383Z"
+  },
+  {
+    "id": 63,
+    "title": "SHIPPING: in e-commerce, shipping matters most after ads; his India Post comparison reel is his most viewed (180K); same parcel Rs 50 vs Rs 100 = you pay double; pick the courier with good service and lower RTO; next video: which courier is right for you",
+    "caption": "My most viewed reel was about shipping. Here's what it taught me 📦👇\n\nAfter ads, shipping is where most of a seller's money goes.\nOne courier ships your parcel for ₹50 with good service. Another charges ₹100 for the same parcel. That's paying double.\n\nDon't pick a courier by its name. Pick the one that gives good service and helps cut your RTO.\n\nNext video: which courier is right for you. Follow and save this 🔖\n\n#Reels #Ecommerce #Shipping #RTO #OnlineBusiness #D2CBrands",
+    "scheduledTimeIST": "15-12-2026 15:22:00 IST",
+    "scheduledDate": "15-12-2026",
+    "scheduledTime": "15:22:00",
+    "localVideoPath": "data/shorts/shipping_v1.mp4",
+    "localCoverPath": "data/shorts/shipping_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-shipping/shipping_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-shipping/shipping_cover.jpg?v=1",
+    "containerId": "17916925974570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-15-shipping.json",
+    "createdAt": "2026-12-15T09:53:04.593Z",
+    "attempts": 1,
+    "publishedMediaId": "18458074906126971",
+    "permalink": "https://www.instagram.com/reel/Dg9v_W-B0EB/",
+    "publishedAt": "2026-12-15T09:53:20.949Z"
   }
 ]
