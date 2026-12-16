@@ -1646,5 +1646,26 @@
     "publishedMediaId": "18458074906126971",
     "permalink": "https://www.instagram.com/reel/Dg9v_W-B0EB/",
     "publishedAt": "2026-12-15T09:53:20.949Z"
+  },
+  {
+    "id": 64,
+    "title": "CLAUDE EDITORS: is Claude taking video editors' jobs? Yes, if you have no experience, emotion or quality; Claude can copy an edit 99% and better; but it can't edit from one reference without your prompt and direction; editors will always be needed, what matters is what you do differently; end twist: this reel was edited by Claude",
+    "caption": "Video editors, is Claude taking your job? Honest answer 🎬👇\n\nYes, if you have no experience, can't feel emotion and don't care about quality. Claude can copy an edit 99% and even make it better.\n\nBut Claude still can't edit from one reference video on its own. You have to prompt it and teach it the hook, the emotion and the pace. Without direction, no AI tool gives you a good edit.\n\nSo editors will always be needed. The real question is what you do differently.\n\nP.S. This reel was edited by Claude. The story was mine.\n\n#Reels #VideoEditing #VideoEditor #Claude #AITools #ContentCreator",
+    "scheduledTimeIST": "16-12-2026 12:01:00 IST",
+    "scheduledDate": "16-12-2026",
+    "scheduledTime": "12:01:00",
+    "localVideoPath": "data/shorts/claude_editors_v1.mp4",
+    "localCoverPath": "data/shorts/claude_editors_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-claude-editors/claude_editors_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-claude-editors/claude_editors_cover.jpg?v=1",
+    "containerId": "17917048839570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-16-claude-editors.json",
+    "createdAt": "2026-12-16T06:31:52.998Z",
+    "attempts": 1,
+    "publishedMediaId": "18135056239842976",
+    "permalink": "https://www.instagram.com/reel/Dg_9yCJh5t7/",
+    "publishedAt": "2026-12-16T06:32:05.958Z"
   }
 ]
