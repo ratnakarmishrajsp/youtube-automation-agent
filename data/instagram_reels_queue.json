@@ -1667,5 +1667,26 @@
     "publishedMediaId": "18135056239842976",
     "permalink": "https://www.instagram.com/reel/Dg_9yCJh5t7/",
     "publishedAt": "2026-12-16T06:32:05.958Z"
+  },
+  {
+    "id": 65,
+    "title": "GPT-6.3 ASTRA + SKYDIVE (landscape news reel): OpenAI's Skydive lets ChatGPT control your Mac by voice, 10x+ faster than old computer use (~2 min vs 11 min per task, human 1.6 h); GPT-6.3 Astra close to Claude Fable 5.2 at ~1/10th the cost per task, better at 3D animation and video editing; plans: Skydive on Pro + Business Premium, Astra on Plus/Pro/Business/Edu/Enterprise",
+    "caption": "OpenAI just dropped GPT-6.3 Astra and Skydive. ChatGPT can now use your computer 🤯👇\n\n⚡ Skydive = ChatGPT controlling your Mac by voice. Say \"open Claude\" and it opens in milliseconds\n• 10x+ faster than ChatGPT's old computer use\n• ~2 min per task vs 11 min before (a human takes 1.6 hours)\n\n🧠 GPT-6.3 Astra = OpenAI's new model\n• Neck and neck with Claude Fable 5.2\n• About 1/10th the cost per task on agentic coding\n• Much better at 3D animation and video editing\n\n💳 Who gets it?\nSkydive: ChatGPT Pro plans + Business Premium (Mac app)\nAstra: Plus, Pro, Business, Edu, Enterprise\n\nWould you let AI control your computer? Tell me below 👇\n\nSave this and send it to a friend who uses ChatGPT 📌\n\n#Reels #OpenAI #ChatGPT #AINews #AITools #AIAgents #Skydive",
+    "scheduledTimeIST": "16-12-2026 19:04:00 IST",
+    "scheduledDate": "16-12-2026",
+    "scheduledTime": "19:04:00",
+    "localVideoPath": "data/shorts/gpt63_skydive_v1.mp4",
+    "localCoverPath": "data/shorts/gpt63_skydive_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-gpt63-skydive/gpt63_skydive_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-gpt63-skydive/gpt63_skydive_cover.jpg?v=1",
+    "containerId": "17917089741570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-16-gpt63-skydive.json",
+    "createdAt": "2026-12-16T13:36:22.035Z",
+    "attempts": 1,
+    "publishedMediaId": "18133149739892598",
+    "permalink": "https://www.instagram.com/reel/DhAuV5Jz7yD/",
+    "publishedAt": "2026-12-16T13:36:34.820Z"
   }
 ]
