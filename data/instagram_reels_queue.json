@@ -1722,10 +1722,14 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-associates/realestate_associates_v1.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-associates/realestate_associates_cover.jpg?v=1",
     "containerId": "17917319691570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": false,
     "manifest": "data/reels/2026-12-18-realestate-associates.json",
-    "createdAt": "2026-12-18T06:17:03.135Z"
+    "createdAt": "2026-12-18T06:17:03.135Z",
+    "attempts": 1,
+    "publishedMediaId": "18125229461008138",
+    "permalink": "https://www.instagram.com/reel/DhFFpjGNLJN/",
+    "publishedAt": "2026-12-18T06:27:21.808Z"
   },
   {
     "id": 68,
