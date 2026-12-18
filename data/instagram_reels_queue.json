@@ -1726,5 +1726,39 @@
     "isAiGenerated": false,
     "manifest": "data/reels/2026-12-18-realestate-associates.json",
     "createdAt": "2026-12-18T06:17:03.135Z"
+  },
+  {
+    "id": 68,
+    "title": "REAL ESTATE STRATEGY (landscape; he posted it from his phone 16 Dec, DhAYxskyj-Z): empty land to sold-out colony in under 1 year; 1) YouTube + daily Facebook videos, now automated with Claude & Antigravity, 2) the same videos inside Meta Leads + Calls campaigns, 3) every associate trained to generate leads online with Ads Manager / Boost post. DM REAL ESTATE -> strategy guide",
+    "caption": "Empty land to sold-out colony in less than 1 year 📈👇\n\nNo shortcuts — just 3 things done consistently:\n1️⃣ YouTube + daily Facebook videos (now automated with Claude & Antigravity)\n2️⃣ Same videos inside Meta Leads + Calls ad campaigns\n3️⃣ Every associate trained to generate leads online with Ads Manager\n\nThat's how this project did crores in revenue.\n\n💬 Comment \"REAL ESTATE\" for the full strategy guide in your DM 📩\n(Follow @ratnakarcontent first so the DM goes through)\n\nBuilder, associate or project owner? Let's grow your revenue.\n📞 +91 93365 81132 | 💼 ratnakarmishra.in/services\n\n#Reels #RealEstateMarketing #RealEstate #MetaAds #LeadGeneration DigitalMarketing",
+    "scheduledTimeIST": "18-12-2026 11:51:00 IST",
+    "scheduledDate": "18-12-2026",
+    "scheduledTime": "11:51:00",
+    "localVideoPath": "data/shorts/realestate_strategy_v1.mp4",
+    "localCoverPath": "data/shorts/realestate_strategy_cover.jpg",
+    "videoUrl": null,
+    "coverUrl": null,
+    "containerId": null,
+    "status": "PUBLISHED",
+    "manualPost": true,
+    "isAiGenerated": false,
+    "dm": {
+      "keyword": "REAL ESTATE",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/realestate-marketing-strategy",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "Full guide: the real estate marketing strategy (videos, Leads + Calls ads, associates)",
+      "pdf": {
+        "source": "data/shorts/realestate_strategy_v1.mp4",
+        "slug": "realestate-marketing-strategy",
+        "title": "Real estate marketing strategy: empty land to sold-out colony",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-16-realestate-strategy.json",
+    "createdAt": "2026-12-18T06:21:16.700Z",
+    "publishedMediaId": "18140933215708667",
+    "permalink": "https://www.instagram.com/reel/DhAYxskyj-Z/",
+    "publishedAt": "2026-12-16T10:27:57+0000"
   }
 ]
