@@ -1709,5 +1709,22 @@
     "publishedMediaId": "17954961279357381",
     "permalink": "https://www.instagram.com/reel/DhCaEPNtEok/",
     "publishedAt": "2026-12-17T05:17:59.021Z"
+  },
+  {
+    "id": 67,
+    "title": "REAL ESTATE ASSOCIATES (landscape interview at the plot site): he asks 3 associates what changed after the project went online; leads on WhatsApp + direct calls from Meta Ads / Boost post; offline reach is one small circle, online response is way better; approved site + better location; new associate still in training and camera-shy. No DM keyword, services end card",
+    "caption": "Real estate people who stay off camera are missing a huge chance 🎥👇\n\nI asked the associates at our site what changed after the project went online:\n📞 Leads come in on WhatsApp, and buyers call directly\n📈 Meta Ads + Boost post bring them in\n🌍 Offline, you reach one small circle. Online, the response is way better\n✅ An approved site + a better location make the work easier\n\nTwo of them are doing great online. The new one is still in training (and camera-shy 😄).\n\nBuilder, project owner or associate? Let's take your project online.\n📞 +91 93365 81132\n💼 ratnakarmishra.in/services\n\n#Reels #RealEstate #RealEstateMarketing #MetaAds #LeadGeneration #RealEstateLeads",
+    "scheduledTimeIST": "18-12-2026 19:00:00 IST",
+    "scheduledDate": "18-12-2026",
+    "scheduledTime": "19:00:00",
+    "localVideoPath": "data/shorts/realestate_associates_v1.mp4",
+    "localCoverPath": "data/shorts/realestate_associates_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-associates/realestate_associates_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-associates/realestate_associates_cover.jpg?v=1",
+    "containerId": "17917319691570332",
+    "status": "READY_TO_PUBLISH",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-18-realestate-associates.json",
+    "createdAt": "2026-12-18T06:17:03.135Z"
   }
 ]
