@@ -1764,5 +1764,26 @@
     "publishedMediaId": "18140933215708667",
     "permalink": "https://www.instagram.com/reel/DhAYxskyj-Z/",
     "publishedAt": "2026-12-16T10:27:57+0000"
+  },
+  {
+    "id": 69,
+    "title": "META ADS BUDGET: an inconsistent budget (planned 3000, added only 500) pulls Meta Ads performance down; let the full budget run for at least 3 days, then check website, CPR, link clicks and ad creative. No DM keyword",
+    "caption": "Your Meta Ads aren't broken. Your budget is inconsistent 📉👇\n\nYou plan ₹3,000 for a campaign, then add only ₹500. It can't run fully, so performance goes down.\n\nDo this instead:\n✅ Set a decent budget\n✅ Let the full budget run for at least 3 days\n✅ Hands off during that time\n\nThen check these 4 things:\n1️⃣ Website\n2️⃣ CPR (cost per result)\n3️⃣ Link clicks\n4️⃣ Ad creative\n\nWhat's your daily budget right now? Tell me below 👇\n\nSave this before you touch your next campaign 📌\n\n#Reels #MetaAds #FacebookAds #InstagramAds #DigitalMarketing #AdsManager",
+    "scheduledTimeIST": "22-12-2026 11:47:00 IST",
+    "scheduledDate": "22-12-2026",
+    "scheduledTime": "11:47:00",
+    "localVideoPath": "data/shorts/meta_ads_budget_v1.mp4",
+    "localCoverPath": "data/shorts/meta_ads_budget_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-meta-ads-budget/meta_ads_budget_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-meta-ads-budget/meta_ads_budget_cover.jpg?v=1",
+    "containerId": "17917983669570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": false,
+    "manifest": "data/reels/2026-12-22-meta-ads-budget.json",
+    "createdAt": "2026-12-22T06:18:20.898Z",
+    "attempts": 1,
+    "publishedMediaId": "18124924408993044",
+    "permalink": "https://www.instagram.com/reel/DhPZApduUDc/",
+    "publishedAt": "2026-12-22T06:18:34.968Z"
   }
 ]
