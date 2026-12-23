@@ -1785,5 +1785,60 @@
     "publishedMediaId": "18124924408993044",
     "permalink": "https://www.instagram.com/reel/DhPZApduUDc/",
     "publishedAt": "2026-12-22T06:18:34.968Z"
+  },
+  {
+    "id": 70,
+    "title": "JAILER AURA: WhatsApp group story on Dileep Theme; AI joins REEL TEAM, everybody leaves, AI removes the boss. No DM keyword",
+    "caption": "AI joined the group. Everybody left 😎\n\n#Reels #Jailer2 #DileepTheme #AI #VideoEditor #Aura",
+    "scheduledTimeIST": "22-12-2026 18:50:00 IST",
+    "scheduledDate": "22-12-2026",
+    "scheduledTime": "18:50:00",
+    "localVideoPath": "data/shorts/jailer_aura_v3.mp4",
+    "localCoverPath": "data/shorts/jailer_aura_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-jailer-aura/jailer_aura_v3.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-jailer-aura/jailer_aura_cover.jpg?v=1",
+    "containerId": "17918053776570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "manifest": "data/reels/2026-12-22-jailer-aura.json",
+    "createdAt": "2026-12-22T13:21:25.155Z",
+    "attempts": 1,
+    "publishedMediaId": "17900744649684389",
+    "permalink": "https://www.instagram.com/reel/DhQJcIAsAjU/",
+    "publishedAt": "2026-12-22T13:21:39.678Z"
+  },
+  {
+    "id": 71,
+    "title": "CLIENT 3D: the client-change story as a full 3D film; logo bigger, smaller, version 17 at 2 AM, one prompt, 10 versions, client picks #3, 17 rounds become 1",
+    "caption": "Every freelancer has met this client 😂👇\n\nLogo bigger. No, smaller. More popping. More premium. Actually, the first one was fine.\n\n2 AM. Version 17. So I put all the client's wishes in ONE prompt and got 10 versions in 10 styles. Not 17 rounds. Just one.\n\n🔥 Comment \"CLIENT\" and I'll DM you the prompt + the client feedback template 📩\n(DMs go to followers only, so follow first)\n\n#Reels #GraphicDesign #Freelancer #ChatGPT #3DAnimation #AITools",
+    "scheduledTimeIST": "23-12-2026 15:21:00 IST",
+    "scheduledDate": "23-12-2026",
+    "scheduledTime": "15:21:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/client_3d_v1.mp4",
+    "localCoverPath": "data/shorts/client_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-client-3d/client_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-client-3d/client_3d_cover.jpg?v=1",
+    "containerId": "17918214333570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "CLIENT",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/client-ten-versions",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "The 10-versions prompt + client feedback template (guide)",
+      "pdf": {
+        "source": "C:/Users/Ratnakar/Desktop/Main Channel Video/reels/3_final/claude/client_3d_v1.mp4",
+        "slug": "client-ten-versions",
+        "title": "Ten Versions, One Round",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-23-client-3d.json",
+    "createdAt": "2026-12-23T09:52:29.231Z",
+    "attempts": 1,
+    "publishedMediaId": "17901437517417376",
+    "permalink": "https://www.instagram.com/reel/DhSWU0fI4it/",
+    "publishedAt": "2026-12-23T09:52:45.322Z"
   }
 ]
