@@ -1861,5 +1861,39 @@
     "publishedMediaId": "18016245755770965",
     "permalink": "https://www.instagram.com/reel/DhUhDluBUuP/",
     "publishedAt": "2026-12-24T06:05:18.652Z"
+  },
+  {
+    "id": 73,
+    "title": "ACHAR 3D: a boy hunts for business ideas while his mom's achar feeds the street for free; one achar, FSSAI Rs 100, photos with AI, Instagram, Meta Ads",
+    "caption": "He was searching YouTube for a business idea. It was already in his mom's kitchen 🥭👇\n\nThe whole street was eating her achar for free. Here's how to turn it into a real business:\n\n1️⃣ Pick ONE achar, the one everybody praises\n2️⃣ Get your FSSAI registration (₹100 a year for a small home business)\n3️⃣ Take a clean photo and make it look professional with AI. Nobody buys by tasting online, they buy by seeing\n4️⃣ Take orders on your website and WhatsApp\n5️⃣ Post reels that show how you really make it\n6️⃣ When your views grow, test Meta Ads at ₹500 a day\n\nThe achar is the same. Only the way to sell it is new.\n\n🔥 Comment \"ACHAR\" and I'll DM you the full kit: photo prompts, website prompts and every business step 📩\n(DMs go to followers only, so follow first)\n\n#Reels #SmallBusiness #HomeBusiness #BusinessIdeas #MetaAds #AITools #3DAnimation",
+    "scheduledTimeIST": "25-12-2026 09:33:00 IST",
+    "scheduledDate": "25-12-2026",
+    "scheduledTime": "09:33:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/achar_3d_v1.mp4",
+    "localCoverPath": "data/shorts/achar_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-achar-3d/achar_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-achar-3d/achar_3d_cover.jpg?v=1",
+    "containerId": "17918626440570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "ACHAR",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/achar-business-kit",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "The Achar Business Kit: photo prompts, website prompts + all the steps",
+      "pdf": {
+        "source": "C:/Users/Ratnakar/Desktop/Main Channel Video/reels/3_final/claude/achar_3d_v1.mp4",
+        "slug": "achar-business-kit",
+        "title": "Achar Business Kit",
+        "videoUrl": "https://youtu.be/GJ73ISamb_o"
+      }
+    },
+    "manifest": "data/reels/2026-12-25-achar-3d.json",
+    "createdAt": "2026-12-25T04:04:31.797Z",
+    "attempts": 1,
+    "publishedMediaId": "18010592144794983",
+    "permalink": "https://www.instagram.com/reel/DhW4DiYplTG/",
+    "publishedAt": "2026-12-25T04:04:47.262Z"
   }
 ]
