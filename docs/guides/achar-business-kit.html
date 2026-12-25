@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { padding: 18px 16px 96px; font-size: 16px; }
+    .page-container { max-width: 680px; }
+    .download-bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(10, 15, 29, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.12); text-align: center; }
+    .download-bar { display: flex; justify-content: center; gap: 10px; }
+    .download-bar a { display: inline-block; flex: 1; max-width: 260px; padding: 14px 12px; border-radius: 12px;
+      background: #00FF66; color: #0A0F1D; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; text-decoration: none; }
+    .download-bar a.svc { background: #F4B740; }
+    @media (max-width: 600px) {
+      body { font-size: 15.5px; }
+      .header-banner { flex-wrap: wrap; gap: 10px; }
+    }
+  </style>
+  <title>ACHAR BUSINESS KIT: PHOTO PROMPTS, WEBSITE PROMPTS, ALL THE STEPS - Ratnakar Mishra Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0A0F1D;
+      color: #E2E8F0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page-container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 22px;
+    }
+    .creator-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .creator-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00FF66 0%, #38BDF8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      color: #0A0F1D;
+      font-size: 16px;
+    }
+    .creator-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .creator-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+    }
+    .creator-handle {
+      font-size: 11px;
+      color: #38BDF8;
+      font-weight: 600;
+    }
+    .badge-tag {
+      background: rgba(0, 255, 102, 0.12);
+      border: 1px solid #00FF66;
+      color: #00FF66;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-section {
+      background: linear-gradient(145deg, rgba(20, 30, 55, 0.7) 0%, rgba(10, 15, 29, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: #00FF66;
+    }
+    .doc-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .doc-subtitle {
+      color: #94A3B8;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .section-card {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .section-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFE600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.2px;
+    }
+    .section-heading::before {
+      content: '■';
+      color: #00FF66;
+      font-size: 11px;
+    }
+    /* copy-paste prompt blocks inside a bullet */
+    pre.prompt { white-space: pre-wrap; word-break: break-word; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: #E2E8F0; margin: 4px 0 10px; }
+    .bullets-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .bullets-list li {
+      position: relative;
+      padding-left: 20px;
+      color: #CBD5E1;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .bullets-list li::before {
+      content: '👉';
+      position: absolute;
+      left: 0;
+      top: 0px;
+      font-size: 12px;
+    }
+    .checklist-card {
+      background: rgba(16, 32, 28, 0.75);
+      border: 1px solid rgba(0, 255, 102, 0.3);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .checklist-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14.5px;
+      color: #00FF66;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #F1F5F9;
+    }
+    .check-box {
+      min-width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: #00FF66;
+      color: #0A0F1D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .takeaway-card {
+      background: linear-gradient(135deg, rgba(255, 230, 0, 0.08) 0%, rgba(56, 189, 248, 0.08) 100%);
+      border: 1px solid #FFE600;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .takeaway-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 11.5px;
+      color: #FFE600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .takeaway-text {
+      font-size: 13.5px;
+      color: #FFFFFF;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .video-cta-card {
+      background: #0F172A;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .video-cta-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #38BDF8;
+    }
+    .video-cta-link {
+      background: #38BDF8;
+      color: #0A0F1D;
+      padding: 7px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    /* His services (12 Nov 2026: "guide mein services ka link har jagah"): a strip under the header,
+       a line at the end of every section, a card before the checklist and the footer. */
+    .services-strip {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(244, 183, 64, 0.1); border: 1px solid rgba(244, 183, 64, 0.55); border-radius: 12px;
+      padding: 10px 16px; margin-bottom: 18px; font-size: 13px; color: #FDE9B8; page-break-inside: avoid;
+    }
+    .services-strip b { color: #F4B740; }
+    .services-strip a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .section-services {
+      margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(244, 183, 64, 0.35);
+      font-size: 12.5px; color: #CBD5E1;
+    }
+    .section-services a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .services-card {
+      background: linear-gradient(135deg, rgba(244, 183, 64, 0.14) 0%, rgba(15, 23, 42, 0.9) 70%);
+      border: 1px solid #F4B740; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; page-break-inside: avoid;
+    }
+    .services-card .label { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 12px; color: #F4B740; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+    .services-card .title { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 18px; color: #FFFFFF; margin-bottom: 8px; }
+    .services-card .text { font-size: 13px; color: #CBD5E1; line-height: 1.55; margin-bottom: 12px; }
+    .services-card .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .services-card .btn { display: inline-block; background: #F4B740; color: #0A0F1D; padding: 9px 16px; border-radius: 8px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 13px; }
+    .services-card .phone { color: #F4B740; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .footer-bar a { color: #F4B740; text-decoration: none; font-weight: 600; }
+    .footer-bar {
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <div class="header-banner">
+      <div class="creator-brand">
+        <div class="creator-avatar">R</div>
+        <div class="creator-info">
+          <span class="creator-name">Ratnakar Mishra</span>
+          <span class="creator-handle">@ratnakarcontent</span>
+        </div>
+      </div>
+      <div class="badge-tag">🥭 HOME BUSINESS</div>
+    </div>
+
+    <div class="services-strip">
+      <span>💼 <b>Want this done for you?</b> I set it up for your business.</span>
+      <span><a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · <a href="tel:+919336581132">📞 +91 93365 81132</a></span>
+    </div>
+
+    <div class="hero-section">
+      <h1 class="doc-title">ACHAR BUSINESS KIT: PHOTO PROMPTS, WEBSITE PROMPTS, ALL THE STEPS</h1>
+      <p class="doc-subtitle">Everything from the reel in one place. Copy the prompts, fill in the brackets, and go step by step. It works the same way for masala, papad, sweets or anything else you make at home.</p>
+    </div>
+
+    <div class="sections-container">
+      
+    <div class="section-card">
+      <div class="section-heading">Step one: pick one achar</div>
+      <ul class="bullets-list">
+        <li>Don't start with ten types. Start with <b>the one everybody already praises</b>.</li>
+        <li>Give a small taste to people outside your family and ask one question: <b>"Would you pay for this?"</b> Praise is nice. A yes to paying is what counts.</li>
+        <li>Write the recipe down with exact weights, so every jar tastes the same.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step two: FSSAI registration</div>
+      <ul class="bullets-list">
+        <li>Do this <b>before you sell</b>. A small home food business needs the <b>basic registration (Form A)</b> on the official site: <a href="https://foscos.fssai.gov.in" style="color:skyblue">foscos.fssai.gov.in</a></li>
+        <li>The government fee is <b>₹100 for one year</b>. It covers a yearly turnover of up to one and a half crore rupees. An agent may ask for more: that extra is the agent's own charge.</li>
+        <li>Keep ready: your photo, an ID proof and the address of the kitchen.</li>
+        <li>On your label, plan space for: product name, ingredients, net weight, date made, best before date, your name and address, the FSSAI number and the green veg mark. Check the full label list on the FSSAI site before you print.</li>
+        <li>Fee and limit checked in December, the month this reel came out. Rules change, so look at the official site before you apply.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step three: know your real cost</div>
+      <ul class="bullets-list">
+        <li>Most beginners forget the jar, the courier and the ad cost, and lose money on every order. Paste this into ChatGPT, Gemini or Claude with your own numbers:</li>
+        <li><pre class="prompt">I make [TYPE OF ACHAR] at home in [CITY] and want to sell it online. I am a beginner, so use simple words.
+
+My numbers for one jar:
+- ingredients: [Rs]
+- jar, lid and label: [Rs]
+- packing box and bubble wrap: [Rs]
+- courier: [Rs]
+- ad cost for one order (my guess): [Rs]
+- weight of achar in the jar: [grams]
+
+Do this:
+Add up my real cost for one jar and show the sum line by line.
+Tell me the profit or loss if I sell at [Rs].
+Suggest a price for a single jar and for a pack of two, and explain why the courier cost matters less in the pack.
+List what is missing or looks wrong in my numbers. Do not invent market prices: if you need one, tell me how to check it.</pre></li>
+        <li>Need a name for the label too?</li>
+        <li><pre class="prompt">Suggest ten brand names for my homemade [TYPE OF ACHAR] from [CITY / REGION]. The feeling: homemade, honest, a mother's recipe.
+Easy to say in Hindi and English, short enough for a small label. For each name give one line for the label.
+Then remind me to check that the name is free: trademark search, Instagram handle and website address.</pre></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step four: the photo prompts</div>
+      <ul class="bullets-list">
+        <li>Nobody can taste your achar online. They buy what they see. So first take <b>one clean phone photo</b>: glass jar, daylight, plain background, label facing the camera. No steel box.</li>
+        <li>Open <b>Gemini</b> or <b>ChatGPT</b>, upload that photo and paste one of these. Clean studio photo:</li>
+        <li><pre class="prompt">Place this exact jar on a clean studio table with soft daylight and a plain warm background, premium food brand look, sharp focus on the jar, vertical photo.
+Keep the label exactly the same. Do not change the jar's shape, the lid, the colour of the achar or any letters on the label.</pre></li>
+        <li>Festive photo for ads and offers:</li>
+        <li><pre class="prompt">Use this exact jar. Put it on a round red and gold pedestal in front of a deep red background with a soft golden glow, a few whole spices and fresh raw mango pieces around the base, premium Indian food ad, soft key light from the left, vertical photo.
+Keep the label, the lid and the achar inside exactly the same. Do not add any text.</pre></li>
+        <li>Food photo for Instagram:</li>
+        <li><pre class="prompt">Show this exact jar, open, next to a home-style Indian thali with hot paratha, and one spoon of the same achar on the plate. Wooden table, morning window light, real home kitchen feeling, vertical photo.
+The achar on the plate must look the same as the achar in the jar. Keep the label exactly the same.</pre></li>
+        <li>AI often changes small letters on a label. Zoom in and read every word. If something is wrong, paste this in the same chat:</li>
+        <li><pre class="prompt">The label text changed. Keep this exact image, same angle, same light. Only fix the label so every word is exactly this:
+[PASTE EVERY WORD OF YOUR LABEL HERE, LINE BY LINE]</pre></li>
+        <li><b>One honest rule:</b> the achar in the photo must look like the achar in the jar you send. If it looks different, you get returns and bad reviews.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step five: the website prompts</div>
+      <ul class="bullets-list">
+        <li>You can start with only WhatsApp. When people start asking for a link, make a page. Paste this into <b>Claude</b>, <b>Gemini</b>, <b>Antigravity</b> or any AI website builder:</li>
+        <li><pre class="prompt">Build a one-page mobile website for my homemade achar brand.
+Brand name: [NAME]. Product: [TYPE OF ACHAR], [WEIGHT], price [Rs]. City: [CITY]. WhatsApp number: [NUMBER with country code]. FSSAI number: [NUMBER].
+
+Sections, in this order:
+- top: my jar photo, the brand name, one line about the taste, the price and a big "Order on WhatsApp" button,
+- how it is made: three short steps with my own kitchen photos,
+- what is inside: the full ingredient list, weight, how long it keeps, how to store it,
+- delivery and payment: where I deliver, how many days, how to pay,
+- common questions,
+- footer: FSSAI number, address, phone.
+
+Rules:
+- The WhatsApp button opens a chat with this message ready: "Hi, I want to order [PRODUCT]. Quantity: ".
+- Keep the button fixed at the bottom of the screen on mobile.
+- Warm colours (deep red, mustard, cream), large readable text, fast loading.
+- Do not write reviews, ratings, awards or customer numbers. I will add real ones later. Mark every place where you need a photo or a fact from me.</pre></li>
+        <li>Already on <b>Shopify</b>? Open your theme in Claude Code, Antigravity or Codex and use this instead:</li>
+        <li><pre class="prompt">You are editing my Shopify theme. Make the product page for my achar easy to buy from on a phone:
+- under the price: weight, "homemade in [CITY]" and the delivery time,
+- an "Order on WhatsApp" button under Add to cart, opening a chat with the product name filled in,
+- three blocks below: Ingredients, How we make it, How to store it. The text comes from section settings so I can edit it,
+- my FSSAI number near the bottom of the page.
+Mobile first. Work on a copy of the theme, not the live one. Do not add invented reviews, timers or stock counters.</pre></li>
+        <li>Before you share the link, open it on your own phone and place one full test order.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step six: Instagram and WhatsApp</div>
+      <ul class="bullets-list">
+        <li>Post how you <b>really</b> make it: cutting the mango, drying it in the sun, mixing the masala, filling the jar. Real hands and a real kitchen build trust faster than a perfect ad.</li>
+        <li><pre class="prompt">Write a short Instagram reel script about how I make [TYPE OF ACHAR] at home. I film it on my phone in my real kitchen.
+What really happens, step by step: [WRITE YOUR REAL STEPS]
+Whose recipe it is: [NAME / STORY]
+
+Give me: one opening line that makes people stop, five or six shots (what the camera sees and what I say), and one closing line that tells people to order on WhatsApp.
+Simple spoken Hindi, no big claims, no health promises.</pre></li>
+        <li>Install the free <b>WhatsApp Business</b> app, add your jar to the catalogue and save this as a quick reply:</li>
+        <li><pre class="prompt">Namaste! Thank you for your message.
+[PRODUCT], [WEIGHT]: Rs [PRICE]. Delivery to your area: Rs [COST], about [DAYS] days.
+To order, please send: your name, full address with pincode, phone number, and how many jars.</pre></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Step seven: Meta Ads</div>
+      <ul class="bullets-list">
+        <li>Go to ads <b>after</b> one of your reels already does well without money. That reel is your first ad.</li>
+        <li>Open the <b>Meta Ad Library</b>: <a href="https://www.facebook.com/ads/library" style="color:skyblue">facebook.com/ads/library</a>. Choose India, all ads, and search "achar" and "pickle".</li>
+        <li>Look for ads that have been running for a long time. Note the first line, the photo, the offer and where the button goes. <b>Copy the method, not the photo or the words.</b></li>
+        <li>In Ads Manager, start testing with <b>₹500 per day</b>. Put two or three different creatives in it and leave it alone for about a week. Changing it every day spoils the test.</li>
+        <li>Then compare one thing: ad cost for one order against your profit on one jar from step three. If the ad cost is higher, fix the photo, the offer or the pack size before you add money.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+    </div>
+
+    <div class="services-card">
+      <div class="label">💼 Done-for-you services</div>
+      <div class="title">Don't want to set this up yourself?</div>
+      <div class="text">I set it up for you: Meta &amp; Google ads, AI automation, auto-DM, Shopify stores and checkouts, websites, and 1:1 help calls. Pay online, no passwords needed, WhatsApp reply within 30 minutes.</div>
+      <div class="row">
+        <a class="btn" href="https://ratnakarmishra.in/services">See services &amp; prices → ratnakarmishra.in/services</a>
+        <a class="phone" href="tel:+919336581132">📞 +91 93365 81132</a>
+      </div>
+    </div>
+
+    <div class="checklist-card">
+      <div class="checklist-heading">⚡ Action Checklist</div>
+      <div class="checklist-items">
+        
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>One achar picked, recipe written with exact weights</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>FSSAI registration done, number on the label</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Real cost of one jar added up, including courier and ads</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>One clean phone photo, AI photos checked letter by letter</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>WhatsApp Business ready with catalogue and quick reply</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>First reel posted: how you really make it</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Ad Library checked, first test at ₹500 per day</div>
+    </div>
+  
+      </div>
+    </div>
+
+    <div class="takeaway-card">
+      <div class="takeaway-label">💡 Key Takeaway</div>
+      <div class="takeaway-text">The achar stays the same. Only the way you show it and sell it changes. Start with one jar, one good photo and one reel this week.</div>
+    </div>
+
+    <div class="video-cta-card">
+      <div class="video-cta-text">
+        <span>📺</span>
+        <span>Watch the complete in-depth video breakdown:</span>
+      </div>
+      <a href="https://youtu.be/GJ73ISamb_o" class="video-cta-link">Watch on YouTube</a>
+    </div>
+
+    <div class="footer-bar">
+      <span>@ratnakarcontent · YouTube: Ratnakar Mishra Digital Marketing</span>
+      <span>Services: <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</span>
+    </div>
+  </div>
+  <div class="download-bar"><a href="https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/pdf/achar-business-kit">⬇️ Download PDF</a><a class="svc" href="https://ratnakarmishra.in/services">💼 My services</a></div>
+</body>
+</html>
