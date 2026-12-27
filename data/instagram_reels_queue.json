@@ -1895,5 +1895,60 @@
     "publishedMediaId": "18010592144794983",
     "permalink": "https://www.instagram.com/reel/DhW4DiYplTG/",
     "publishedAt": "2026-12-25T04:04:47.262Z"
+  },
+  {
+    "id": 74,
+    "title": "NEAREST SHOP 3D: she asks the AI for the nearest shop while standing in front of it; it says 2 km; 3 free steps so AI can find a local shop. Jugnu 2027 characters. No DM keyword",
+    "caption": "The shop was right behind her. The AI said \"2 km away\" 😅👇\n\nWhy? Because AI can only suggest what it can read online. If your shop is not online, for AI it does not exist.\n\n3 free things to do today:\n1. Make a Google Business Profile: name, address, phone, hours\n2. Add real photos of your shop, and your prices\n3. Ask your real customers to write a review (never fake ones)\n\nThis does not promise you the first place every time. But only a shop that can be found can be chosen.\n\nSend this to your favourite shopkeeper uncle, and follow @ratnakarcontent for more.\n\n#Reels #GoogleBusinessProfile #LocalBusiness #SmallBusinessIndia #AITools #DigitalMarketing #KiranaStore",
+    "scheduledTimeIST": "26-12-2026 16:33:00 IST",
+    "scheduledDate": "26-12-2026",
+    "scheduledTime": "16:33:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/nearest_shop_3d_v1.mp4",
+    "localCoverPath": "data/shorts/nearest_shop_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-nearest-shop-3d/nearest_shop_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-nearest-shop-3d/nearest_shop_3d_cover.jpg?v=1",
+    "containerId": "17918847738570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "manifest": "data/reels/2026-12-26-nearest-shop-3d.json",
+    "createdAt": "2026-12-26T11:03:55.305Z",
+    "attempts": 1,
+    "publishedMediaId": "18026159147732566",
+    "permalink": "https://www.instagram.com/reel/DhaM4s-Oe4e/",
+    "publishedAt": "2026-12-26T11:04:16.485Z"
+  },
+  {
+    "id": 75,
+    "title": "AI LABEL 3D: Instagram is a fair with a guard at the gate; a real-looking AI man is stopped because he hides it, then goes in with the AI label on",
+    "caption": "Instagram stopped this man at the gate. The reason: he doesn't exist 🚪🤖\n\nThink of Instagram as a huge fair. At the gate stands a guard who checks every photo and video before new people see it.\n\n✅ Real photo: come in\n✅ Cartoon: come in, everyone can see it's a cartoon\n🛑 Real-looking AI photo with no label: gate closed for new people\n\nThe fix takes one second. While posting, turn on \"Add AI label\". Instagram says the label does not cut your reach. Hiding it again and again can cost your whole account.\n\n📩 Comment \"LABEL\" and I'll DM you the full list: when to add it, when not to.\n(DMs go to followers only, so follow first)\n\nSend this to a friend who makes AI photos 👇\n\n#Reels #InstagramTips #AILabel #AITools #DigitalMarketing #ContentCreator",
+    "scheduledTimeIST": "27-12-2026 16:16:00 IST",
+    "scheduledDate": "27-12-2026",
+    "scheduledTime": "16:16:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/ai_label_gate_3d_v1.mp4",
+    "localCoverPath": "data/shorts/ai_label_gate_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-ai-label-gate-3d/ai_label_gate_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-ai-label-gate-3d/ai_label_gate_3d_cover.jpg?v=1",
+    "containerId": "17918977476570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "LABEL",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/instagram-ai-label-list",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "The AI label list: when to add it, when not to",
+      "pdf": {
+        "source": "C:/Users/Ratnakar/Desktop/Main Channel Video/reels/3_final/claude/ai_label_gate_3d_v1.mp4",
+        "slug": "instagram-ai-label-list",
+        "title": "Instagram AI Label List",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-27-ai-label-gate-3d.json",
+    "createdAt": "2026-12-27T10:46:58.525Z",
+    "attempts": 1,
+    "publishedMediaId": "18081608057749479",
+    "permalink": "https://www.instagram.com/reel/DhcvvLoNarR/",
+    "publishedAt": "2026-12-27T10:47:16.762Z"
   }
 ]
