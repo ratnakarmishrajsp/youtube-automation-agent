@@ -1963,7 +1963,7 @@
     "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-neelami-3d/neelami_3d_v1.mp4?v=1",
     "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-neelami-3d/neelami_3d_v1_cover.jpg?v=1",
     "containerId": "17919112371570332",
-    "status": "READY_TO_PUBLISH",
+    "status": "PUBLISHED",
     "isAiGenerated": true,
     "dm": {
       "keyword": "AD",
@@ -1979,6 +1979,10 @@
       }
     },
     "manifest": "data/reels/2026-12-28-neelami-3d.json",
-    "createdAt": "2026-12-28T12:11:46.317Z"
+    "createdAt": "2026-12-28T12:11:46.317Z",
+    "attempts": 1,
+    "publishedMediaId": "18130474018694732",
+    "permalink": "https://www.instagram.com/reel/DhfeNgiK8A6/",
+    "publishedAt": "2026-12-28T12:12:07+0000"
   }
 ]
