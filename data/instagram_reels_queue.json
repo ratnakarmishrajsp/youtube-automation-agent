@@ -1950,5 +1950,35 @@
     "publishedMediaId": "18081608057749479",
     "permalink": "https://www.instagram.com/reel/DhcvvLoNarR/",
     "publishedAt": "2026-12-27T10:47:16.762Z"
+  },
+  {
+    "id": 76,
+    "title": "NEELAMI 3D: every Instagram ad is an auction; a rich shop bids 500 rupees and loses to a 50 rupee ad, because the scale also weighs \"he stops\" and \"good ad\"",
+    "caption": "How a ₹50 ad can beat a ₹500 ad on Instagram ⚖️\n\nBefore you see any ad, there is an auction for your attention. Money is only one of the weights on the scale. Two more are added:\n\n1️⃣ Will this person stop for the ad?\n2️⃣ Is the ad really good, or do people hide it?\n\nSo when an ad is not working, do not just raise the budget. Fix the ad first:\n✅ Show your product in the first 3 seconds\n✅ Say clearly who it is for\n\n(₹50 and ₹500 are only an example to explain the idea.)\n\n📩 Comment \"AD\" and I'll DM you my free guide: how to turn a simple phone photo into a great Instagram ad.\n(DMs go to followers only, so follow first)\n\nSend this to a friend who only knows one trick: more budget 👇\n\n#Reels #MetaAds #InstagramAds #SmallBusinessIndia #DigitalMarketing #FacebookAds",
+    "scheduledTimeIST": "28-12-2026 17:40:00 IST",
+    "scheduledDate": "28-12-2026",
+    "scheduledTime": "17:40:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/neelami_3d_v1.mp4",
+    "localCoverPath": "data/shorts/neelami_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-neelami-3d/neelami_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-neelami-3d/neelami_3d_v1_cover.jpg?v=1",
+    "containerId": "17919112371570332",
+    "status": "READY_TO_PUBLISH",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "AD",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/phone-photo-to-instagram-ad",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "All 3 prompts: AI product shot, label lock, photo to video (guide)",
+      "pdf": {
+        "source": "data/shorts/phone_photo_ad_v1.mp4",
+        "slug": "phone-photo-to-instagram-ad",
+        "title": "Phone photo to Instagram ad",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-28-neelami-3d.json",
+    "createdAt": "2026-12-28T12:11:46.317Z"
   }
 ]
