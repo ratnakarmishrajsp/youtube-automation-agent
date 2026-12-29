@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { padding: 18px 16px 96px; font-size: 16px; }
+    .page-container { max-width: 680px; }
+    .download-bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(10, 15, 29, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.12); text-align: center; }
+    .download-bar { display: flex; justify-content: center; gap: 10px; }
+    .download-bar a { display: inline-block; flex: 1; max-width: 260px; padding: 14px 12px; border-radius: 12px;
+      background: #00FF66; color: #0A0F1D; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; text-decoration: none; }
+    .download-bar a.svc { background: #F4B740; }
+    @media (max-width: 600px) {
+      body { font-size: 15.5px; }
+      .header-banner { flex-wrap: wrap; gap: 10px; }
+    }
+  </style>
+  <title>PHODO: THE FULL GOLGAPPA SHOP PLAN - Ratnakar Mishra Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0A0F1D;
+      color: #E2E8F0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page-container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 22px;
+    }
+    .creator-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .creator-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00FF66 0%, #38BDF8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      color: #0A0F1D;
+      font-size: 16px;
+    }
+    .creator-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .creator-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+    }
+    .creator-handle {
+      font-size: 11px;
+      color: #38BDF8;
+      font-weight: 600;
+    }
+    .badge-tag {
+      background: rgba(0, 255, 102, 0.12);
+      border: 1px solid #00FF66;
+      color: #00FF66;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-section {
+      background: linear-gradient(145deg, rgba(20, 30, 55, 0.7) 0%, rgba(10, 15, 29, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: #00FF66;
+    }
+    .doc-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .doc-subtitle {
+      color: #94A3B8;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .section-card {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .section-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFE600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.2px;
+    }
+    .section-heading::before {
+      content: '■';
+      color: #00FF66;
+      font-size: 11px;
+    }
+    /* copy-paste prompt blocks inside a bullet */
+    pre.prompt { white-space: pre-wrap; word-break: break-word; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: #E2E8F0; margin: 4px 0 10px; }
+    .bullets-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .bullets-list li {
+      position: relative;
+      padding-left: 20px;
+      color: #CBD5E1;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .bullets-list li::before {
+      content: '👉';
+      position: absolute;
+      left: 0;
+      top: 0px;
+      font-size: 12px;
+    }
+    .checklist-card {
+      background: rgba(16, 32, 28, 0.75);
+      border: 1px solid rgba(0, 255, 102, 0.3);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .checklist-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14.5px;
+      color: #00FF66;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #F1F5F9;
+    }
+    .check-box {
+      min-width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: #00FF66;
+      color: #0A0F1D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .takeaway-card {
+      background: linear-gradient(135deg, rgba(255, 230, 0, 0.08) 0%, rgba(56, 189, 248, 0.08) 100%);
+      border: 1px solid #FFE600;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .takeaway-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 11.5px;
+      color: #FFE600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .takeaway-text {
+      font-size: 13.5px;
+      color: #FFFFFF;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .video-cta-card {
+      background: #0F172A;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .video-cta-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #38BDF8;
+    }
+    .video-cta-link {
+      background: #38BDF8;
+      color: #0A0F1D;
+      padding: 7px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    /* His services (12 Nov 2026: "guide mein services ka link har jagah"): a strip under the header,
+       a line at the end of every section, a card before the checklist and the footer. */
+    .services-strip {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(244, 183, 64, 0.1); border: 1px solid rgba(244, 183, 64, 0.55); border-radius: 12px;
+      padding: 10px 16px; margin-bottom: 18px; font-size: 13px; color: #FDE9B8; page-break-inside: avoid;
+    }
+    .services-strip b { color: #F4B740; }
+    .services-strip a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .section-services {
+      margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(244, 183, 64, 0.35);
+      font-size: 12.5px; color: #CBD5E1;
+    }
+    .section-services a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .services-card {
+      background: linear-gradient(135deg, rgba(244, 183, 64, 0.14) 0%, rgba(15, 23, 42, 0.9) 70%);
+      border: 1px solid #F4B740; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; page-break-inside: avoid;
+    }
+    .services-card .label { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 12px; color: #F4B740; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+    .services-card .title { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 18px; color: #FFFFFF; margin-bottom: 8px; }
+    .services-card .text { font-size: 13px; color: #CBD5E1; line-height: 1.55; margin-bottom: 12px; }
+    .services-card .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .services-card .btn { display: inline-block; background: #F4B740; color: #0A0F1D; padding: 9px 16px; border-radius: 8px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 13px; }
+    .services-card .phone { color: #F4B740; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .footer-bar a { color: #F4B740; text-decoration: none; font-weight: 600; }
+    .footer-bar {
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <div class="header-banner">
+      <div class="creator-brand">
+        <div class="creator-avatar">R</div>
+        <div class="creator-info">
+          <span class="creator-name">Ratnakar Mishra</span>
+          <span class="creator-handle">@ratnakarcontent</span>
+        </div>
+      </div>
+      <div class="badge-tag">🫧 SHOP CONCEPT</div>
+    </div>
+
+    <div class="services-strip">
+      <span>💼 <b>Want this done for you?</b> I set it up for your business.</span>
+      <span><a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · <a href="tel:+919336581132">📞 +91 93365 81132</a></span>
+    </div>
+
+    <div class="hero-section">
+      <h1 class="doc-title">PHODO: THE FULL GOLGAPPA SHOP PLAN</h1>
+      <p class="doc-subtitle">Everything from the reel in one place: the shop design, the five waters, the machine list, the first month cost sheet, and ten reel ideas so your customers do the marketing. PHODO is a concept, not a running shop: change the name and make it yours.</p>
+    </div>
+
+    <div class="sections-container">
+      
+    <div class="section-card">
+      <div class="section-heading">The idea in one minute</div>
+      <ul class="bullets-list">
+        <li>People do not take photos of a cart. They take photos of <b>something they have never seen</b>. So the shop itself is a golgappa.</li>
+        <li>Inside, nobody puts a hand in the water. <b>Five taps</b>, and the last one has no name.</li>
+        <li>The customer tastes tap five, guesses, and records their own face on the phone stand. They post it and tag a friend. <b>That video is your ad.</b></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Shop design</div>
+      <ul class="bullets-list">
+        <li><b>Size:</b> a front of about ten feet is enough. Counter in front, taps on the back wall, one side open for people to walk in.</li>
+        <li><b>The giant golgappa:</b> ask a fabricator who makes statues or fibreglass sign boards. It should be <b>hollow fibreglass on a steel frame</b>, bolted to the roof, not placed on it. Ask for wind safety in writing.</li>
+        <li><b>Before you order it:</b> written permission from the owner of the building, and ask your municipal office about sign boards and anything fixed on a roof.</li>
+        <li><b>The dripping green water is not real water.</b> Use clear green resin or painted fibreglass. Real water on a roof means leaks and insects.</li>
+        <li><b>Colours:</b> each tap gets its own tile colour, so every photo looks different: green, red brown, yellow, cream, and black for tap five.</li>
+        <li><b>Light:</b> one warm light on the sign and one straight on the customer's face at the phone stand. A dark face means nobody posts the video.</li>
+        <li>Want to see your own shop first? Paste this into Gemini or ChatGPT:</li>
+        <li><pre class="prompt">Design a very small street food shop for golgappa (pani puri), photorealistic, front view, vertical image.
+The shop is about ten feet wide with an open counter. On the flat roof sits one giant golgappa, cracked open at the top, with shiny green mint water dripping down over the edge of the roof. Dark green wooden pillars, yellow handmade tiles on the counter, a red sign board with brass trim that says "[YOUR SHOP NAME]", warm bulbs inside, five brass taps on the back wall.
+Morning sunlight, real Indian street, one person taking a photo with a phone. No other text anywhere.</pre></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">The five waters</div>
+      <ul class="bullets-list">
+        <li>These are starting recipes for <b>one litre of filtered, chilled water</b>. Make a small batch, taste, change, and write your final weights down.</li>
+        <li>🟢 <b>Mint:</b> two big handfuls of mint, one of coriander, two green chillies, a small piece of ginger, juice of two lemons, one teaspoon roasted cumin powder, one teaspoon black salt. Grind, mix, strain.</li>
+        <li>🟤 <b>Tamarind:</b> half a cup of tamarind pulp, a quarter cup of jaggery, one teaspoon roasted cumin powder, half a teaspoon dry ginger powder, black salt to taste.</li>
+        <li>🟡 <b>Hing:</b> a quarter teaspoon of hing dissolved in a spoon of warm water, juice of two lemons, one teaspoon roasted cumin powder, one teaspoon black salt, a pinch of black pepper.</li>
+        <li>⚪ <b>Garlic:</b> six cloves of garlic ground with two soaked dry red chillies, juice of one lemon, one teaspoon salt. Strain well, it is strong.</li>
+        <li>⚫ <b>Tap five, the secret one:</b> change it every Monday. Ideas to start with: raw mango, kokum, guava and chilli, pineapple and black pepper.</li>
+        <li>Need more secrets?</li>
+        <li><pre class="prompt">Give me twelve ideas for a "secret flavour" golgappa water that people have to guess.
+Rules: vegetarian, easy to find in an Indian market, safe to drink, no alcohol, no nuts, no milk.
+For each one: the main ingredient, three supporting ingredients, a hint I can write on the board, and how hard it is to guess (easy, medium, hard).
+Mark any ingredient that is a common allergy.</pre></li>
+        <li><b>Allergy rule:</b> the secret is a game, safety is not. Keep the ingredient list of tap five behind the counter and ask <b>"Any food allergy?"</b> before anyone drinks.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Machine list</div>
+      <ul class="bullets-list">
+        <li>These are <b>listed prices on seller pages, seen in December</b>, the month this reel came out. They are not quotes. Ask for the final price with GST and transport.</li>
+        <li><b>Two flavours:</b> about fifteen and a half thousand rupees (IndiaMART). Good for testing the idea.</li>
+        <li><b>Three nozzles:</b> from about twenty three thousand to sixty two thousand rupees (IndiaMART and Aajjo).</li>
+        <li><b>Five nozzles:</b> about ninety seven thousand rupees (Aajjo). This is the one in the reel.</li>
+        <li><b>Six nozzles:</b> from about sixty five thousand to eighty eight thousand rupees. Yes, that can be cheaper than five, so always compare sellers.</li>
+        <li><b>Ask every seller:</b> Is the part that touches water food grade steel? Does a sensor start the water? How do I clean the pipes, and how long does it take? Who repairs it in my city? Can I see it running on a video call?</li>
+        <li><b>Also buy:</b> a good water filter, a fridge for the waters, a phone stand fixed to the counter, steel plates, covered bins, gloves and caps.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">First month cost sheet</div>
+      <ul class="bullets-list">
+        <li>Rent and salary are different in every city, so a number from me would be a guess. <b>Fill in your own.</b></li>
+        <li><b>You pay once:</b> shop deposit · machine · giant golgappa · counter and tiles · sign board and lights · filter and fridge · licence.</li>
+        <li><b>You pay every month:</b> rent · stock · staff · electricity · cleaning · repairs.</li>
+        <li><b>The example from the reel:</b> ₹40 × 150 plates = ₹6,000 in a day. For thirty days that is ₹1,80,000. <b>This is sales, not profit</b>, and only if you really sell 150 plates every single day. Stock, rent and staff come out of it.</li>
+        <li>Let AI do the sum with your numbers:</li>
+        <li><pre class="prompt">I want to open a small golgappa shop in [CITY, AREA]. I am a beginner, so use simple words.
+
+My numbers:
+- shop rent for one month: [Rs], deposit: [Rs]
+- machine: [Rs]
+- giant golgappa on the roof, made by a local fabricator: [Rs]
+- counter, tiles, sign board, lights: [Rs]
+- stock for one month (puri, potato, masala, plates, filtered water): [Rs]
+- staff salary for one month: [Rs], electricity: [Rs]
+- price of one plate: [Rs], my stock cost for one plate: [Rs]
+- plates I can really sell in one day: [NUMBER]
+
+Do this:
+Make two lists: money I spend only once, and money I spend every month.
+Show my sales, my costs and what is left for one month, line by line.
+Tell me how many plates a day I must sell just to not lose money.
+Then show the same thing if I sell only half the plates.
+List what is missing in my numbers. Do not invent local prices: if you need one, tell me whom to ask.</pre></li>
+        <li><b>Test before you spend:</b> stand near the shop on a weekday and on a Sunday and count how many people walk past in one hour. Then sell your five waters from a small table first.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Licence and hygiene</div>
+      <ul class="bullets-list">
+        <li>A small food business needs the <b>basic FSSAI registration</b>. It covers a yearly turnover of up to one and a half crore rupees and the government fee is one hundred rupees a year. Official site: <a href="https://foscos.fssai.gov.in" style="color:skyblue">foscos.fssai.gov.in</a></li>
+        <li>Street vendors already registered with their municipality or Town Vending Committee count as registered with FSSAI too.</li>
+        <li>Ask your municipal office about the shop licence and the sign board. Rules differ from city to city.</li>
+        <li><b>Water is everything.</b> Filtered water only, fresh every day, kept cold, pipes washed every night. One bad stomach can finish the shop.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">The tap five game: rules that work</div>
+      <ul class="bullets-list">
+        <li>One guess per person per visit. Write the rule on the wall so nobody argues.</li>
+        <li>Right guess: <b>the full plate is free</b>. Wrong guess: they pay for the plate and get the hint for next time.</li>
+        <li>Keep the free plates under control: if too many people guess right, the flavour is too easy. Change it.</li>
+        <li>Ask before you repost a customer's video. Never post a child's video without a parent's yes.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Ten reel ideas for the shop</div>
+      <ul class="bullets-list">
+        <li><b>Guess tap five:</b> only the face, no answer. Ask people to guess in the comments.</li>
+        <li><b>The wrong guess:</b> the five funniest answers of the week.</li>
+        <li><b>The crack:</b> one finger breaks a golgappa, very close, with real sound.</li>
+        <li><b>One breath:</b> six golgappas, no stopping.</li>
+        <li><b>Friend against friend:</b> the one who guesses wrong pays.</li>
+        <li><b>Grandmother tries the machine</b> for the first time.</li>
+        <li><b>Building the roof:</b> the giant golgappa comes on a truck and goes up.</li>
+        <li><b>Monday secret:</b> filling the new flavour, with the label hidden.</li>
+        <li><b>The answer:</b> on Sunday, show what tap five was.</li>
+        <li><b>One day in numbers:</b> plates sold, free plates given, the real total.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+    </div>
+
+    <div class="services-card">
+      <div class="label">💼 Done-for-you services</div>
+      <div class="title">Don't want to set this up yourself?</div>
+      <div class="text">I set it up for you: Meta &amp; Google ads, AI automation, auto-DM, Shopify stores and checkouts, websites, and 1:1 help calls. Pay online, no passwords needed, WhatsApp reply within 30 minutes.</div>
+      <div class="row">
+        <a class="btn" href="https://ratnakarmishra.in/services">See services &amp; prices → ratnakarmishra.in/services</a>
+        <a class="phone" href="tel:+919336581132">📞 +91 93365 81132</a>
+      </div>
+    </div>
+
+    <div class="checklist-card">
+      <div class="checklist-heading">⚡ Action Checklist</div>
+      <div class="checklist-items">
+        
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Name chosen, trademark and Instagram handle checked</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>People counted outside the shop on a weekday and a Sunday</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Five waters tested on ten people who are not family</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Three machine sellers compared on a video call</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Cost sheet filled in, and also with half the plates</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Owner's written permission for the roof</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>FSSAI registration done</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Phone stand and face light ready, first tap five reel recorded</div>
+    </div>
+  
+      </div>
+    </div>
+
+    <div class="takeaway-card">
+      <div class="takeaway-label">💡 Key Takeaway</div>
+      <div class="takeaway-text">Do not copy the golgappa. Copy the thinking: make a shop people must photograph, and a game people must share. Then your customers bring the next customer.</div>
+    </div>
+
+    <div class="video-cta-card">
+      <div class="video-cta-text">
+        <span>📺</span>
+        <span>Watch the complete in-depth video breakdown:</span>
+      </div>
+      <a href="https://www.youtube.com/@ratnakarmishra06" class="video-cta-link">Watch on YouTube</a>
+    </div>
+
+    <div class="footer-bar">
+      <span>@ratnakarcontent · YouTube: Ratnakar Mishra Digital Marketing</span>
+      <span>Services: <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</span>
+    </div>
+  </div>
+  <div class="download-bar"><a href="https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/pdf/golgappa-shop-plan">⬇️ Download PDF</a><a class="svc" href="https://ratnakarmishra.in/services">💼 My services</a></div>
+</body>
+</html>
