@@ -1984,5 +1984,39 @@
     "publishedMediaId": "18130474018694732",
     "permalink": "https://www.instagram.com/reel/DhfeNgiK8A6/",
     "publishedAt": "2026-12-28T12:12:07+0000"
+  },
+  {
+    "id": 77,
+    "title": "PHODO 3D: a golgappa shop that is itself a golgappa; five taps, the last one has no name, and the customer does the marketing",
+    "caption": "I would never open a golgappa cart 🫧 I would build a shop that IS a golgappa.\n\nA giant one on the roof, cracked open, with mint water dripping down the front. Nobody walks past that without a photo.\n\nInside: five taps, and nobody puts a hand in the water.\n🟢 Mint  🟤 Tamarind  🟡 Hing  ⚪ Garlic\n⚫ Tap five has no name.\n\nTaste it, guess what is inside, and record your face. Guess right and the full plate is free. The customer posts the video and tags a friend. That is the whole marketing budget: ₹0.\n\nThe maths: ₹40 × 150 plates a day = ₹6,000 a day, ₹1,80,000 a month. That is sales, not profit: stock, rent and staff come out of it. (Example numbers, and PHODO is only a concept.)\n\n📩 Comment \"PHODO\" and I'll DM you the full plan: shop design, five waters, machine list, first month cost sheet and 10 reel ideas.\n(DMs go to followers only, so follow first)\n\nWhat would you put in tap five? 👇\n\n#Reels #Golgappa #PaniPuri #BusinessIdeas #SmallBusinessIndia #InstagramMarketing",
+    "scheduledTimeIST": "29-12-2026 09:56:00 IST",
+    "scheduledDate": "29-12-2026",
+    "scheduledTime": "09:56:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/golgappa_3d_v1.mp4",
+    "localCoverPath": "data/shorts/golgappa_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-golgappa-phodo-3d/golgappa_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-golgappa-phodo-3d/golgappa_3d_v1_cover.jpg?v=1",
+    "containerId": "17919199125570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "PHODO",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/golgappa-shop-plan",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "Full shop plan: design, five waters, machine list, cost sheet, 10 reel ideas",
+      "pdf": {
+        "source": "C:/Users/Ratnakar/Desktop/Main Channel Video/reels/3_final/claude/golgappa_3d_v1.mp4",
+        "slug": "golgappa-shop-plan",
+        "title": "PHODO: the full golgappa shop plan",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-28-golgappa-phodo-3d.json",
+    "createdAt": "2026-12-29T04:27:33.079Z",
+    "attempts": 1,
+    "publishedMediaId": "18048718589838794",
+    "permalink": "https://www.instagram.com/reel/DhhN5TriBZm/",
+    "publishedAt": "2026-12-29T04:27:50.399Z"
   }
 ]
