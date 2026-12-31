@@ -2039,5 +2039,39 @@
     "publishedMediaId": "18116568629523600",
     "permalink": "https://www.instagram.com/reel/DhjyeBZB0p0/",
     "publishedAt": "2026-12-30T04:25:52.498Z"
+  },
+  {
+    "id": 79,
+    "title": "RIVAL 3D: a burger for less than one rupee, but first you had to go to the enemy's shop; now a small shop does the same with a 1 km map pin",
+    "caption": "They sold a burger for less than one rupee. But first you had to go to the rival's shop 🍔\n\nTrue story, America 2018: go within 180 metres of McDonald's, open the Burger King app, and the burger is 1 cent. Then the app shows you the way to Burger King. Nine days, 1.5 million new downloads.\n\nYour small shop can use the same thinking:\n📍 Meta Ads → drop the pin on the big shop near you\n⭕ Radius: 1 km\n✍️ Do not write \"we are the best\". Write the one thing they do not have: open on Sunday, free home delivery.\n\nOnly write what is true for your shop, and never name the other one.\n\n📩 Follow this page, then comment \"RIVAL\" and I'll send you the full 1 km ad setup + 10 offer lines to copy.\n\nWhat does your shop have that the big one does not? 👇\n\nWant it done for you? ratnakarmishra.in/services\n\n#Reels #MetaAds #SmallBusinessIndia #LocalBusiness #MarketingIdeas #InstagramAds",
+    "scheduledTimeIST": "31-12-2026 09:37:00 IST",
+    "scheduledDate": "31-12-2026",
+    "scheduledTime": "09:37:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/dushman_3d_v1.mp4",
+    "localCoverPath": "data/shorts/dushman_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-rival-3d/dushman_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-rival-3d/dushman_3d_v1_cover.jpg?v=1",
+    "containerId": "17919457932570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "dm": {
+      "keyword": "RIVAL",
+      "link": "https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/guide/rival-1km-ad",
+      "followGate": "all",
+      "lang": "en",
+      "resourceLabel": "The 1 km ad setup: drop the pin, set the radius, pick the budget, plus 10 offer lines to copy",
+      "pdf": {
+        "source": "C:/Users/Ratnakar/Desktop/Main Channel Video/reels/3_final/claude/dushman_3d_v1.mp4",
+        "slug": "rival-1km-ad",
+        "title": "RIVAL: the 1 km ad setup",
+        "videoUrl": "https://www.youtube.com/@ratnakarmishra06"
+      }
+    },
+    "manifest": "data/reels/2026-12-30-rival-3d.json",
+    "createdAt": "2026-12-31T04:08:35.985Z",
+    "attempts": 1,
+    "publishedMediaId": "17918445930605278",
+    "permalink": "https://www.instagram.com/reel/DhmVT0GBClz/",
+    "publishedAt": "2026-12-31T04:08:52.739Z"
   }
 ]
