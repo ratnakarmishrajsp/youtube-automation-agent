@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { padding: 18px 16px 96px; font-size: 16px; }
+    .page-container { max-width: 680px; }
+    .download-bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(10, 15, 29, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.12); text-align: center; }
+    .download-bar { display: flex; justify-content: center; gap: 10px; }
+    .download-bar a { display: inline-block; flex: 1; max-width: 260px; padding: 14px 12px; border-radius: 12px;
+      background: #00FF66; color: #0A0F1D; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; text-decoration: none; }
+    .download-bar a.svc { background: #F4B740; }
+    @media (max-width: 600px) {
+      body { font-size: 15.5px; }
+      .header-banner { flex-wrap: wrap; gap: 10px; }
+    }
+  </style>
+  <title>CUTTING: THE FULL SALON PLAN - Ratnakar Mishra Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0A0F1D;
+      color: #E2E8F0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page-container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 22px;
+    }
+    .creator-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .creator-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00FF66 0%, #38BDF8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      color: #0A0F1D;
+      font-size: 16px;
+    }
+    .creator-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .creator-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+    }
+    .creator-handle {
+      font-size: 11px;
+      color: #38BDF8;
+      font-weight: 600;
+    }
+    .badge-tag {
+      background: rgba(0, 255, 102, 0.12);
+      border: 1px solid #00FF66;
+      color: #00FF66;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-section {
+      background: linear-gradient(145deg, rgba(20, 30, 55, 0.7) 0%, rgba(10, 15, 29, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: #00FF66;
+    }
+    .doc-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .doc-subtitle {
+      color: #94A3B8;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .section-card {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .section-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFE600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.2px;
+    }
+    .section-heading::before {
+      content: '■';
+      color: #00FF66;
+      font-size: 11px;
+    }
+    /* copy-paste prompt blocks inside a bullet */
+    pre.prompt { white-space: pre-wrap; word-break: break-word; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: #E2E8F0; margin: 4px 0 10px; }
+    .bullets-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .bullets-list li {
+      position: relative;
+      padding-left: 20px;
+      color: #CBD5E1;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .bullets-list li::before {
+      content: '👉';
+      position: absolute;
+      left: 0;
+      top: 0px;
+      font-size: 12px;
+    }
+    .checklist-card {
+      background: rgba(16, 32, 28, 0.75);
+      border: 1px solid rgba(0, 255, 102, 0.3);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .checklist-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14.5px;
+      color: #00FF66;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #F1F5F9;
+    }
+    .check-box {
+      min-width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: #00FF66;
+      color: #0A0F1D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .takeaway-card {
+      background: linear-gradient(135deg, rgba(255, 230, 0, 0.08) 0%, rgba(56, 189, 248, 0.08) 100%);
+      border: 1px solid #FFE600;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .takeaway-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 11.5px;
+      color: #FFE600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .takeaway-text {
+      font-size: 13.5px;
+      color: #FFFFFF;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .video-cta-card {
+      background: #0F172A;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .video-cta-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #38BDF8;
+    }
+    .video-cta-link {
+      background: #38BDF8;
+      color: #0A0F1D;
+      padding: 7px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    /* His services (12 Nov 2026: "guide mein services ka link har jagah"): a strip under the header,
+       a line at the end of every section, a card before the checklist and the footer. */
+    .services-strip {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(244, 183, 64, 0.1); border: 1px solid rgba(244, 183, 64, 0.55); border-radius: 12px;
+      padding: 10px 16px; margin-bottom: 18px; font-size: 13px; color: #FDE9B8; page-break-inside: avoid;
+    }
+    .services-strip b { color: #F4B740; }
+    .services-strip a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .section-services {
+      margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(244, 183, 64, 0.35);
+      font-size: 12.5px; color: #CBD5E1;
+    }
+    .section-services a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .services-card {
+      background: linear-gradient(135deg, rgba(244, 183, 64, 0.14) 0%, rgba(15, 23, 42, 0.9) 70%);
+      border: 1px solid #F4B740; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; page-break-inside: avoid;
+    }
+    .services-card .label { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 12px; color: #F4B740; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+    .services-card .title { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 18px; color: #FFFFFF; margin-bottom: 8px; }
+    .services-card .text { font-size: 13px; color: #CBD5E1; line-height: 1.55; margin-bottom: 12px; }
+    .services-card .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .services-card .btn { display: inline-block; background: #F4B740; color: #0A0F1D; padding: 9px 16px; border-radius: 8px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 13px; }
+    .services-card .phone { color: #F4B740; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .footer-bar a { color: #F4B740; text-decoration: none; font-weight: 600; }
+    .footer-bar {
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <div class="header-banner">
+      <div class="creator-brand">
+        <div class="creator-avatar">R</div>
+        <div class="creator-info">
+          <span class="creator-name">Ratnakar Mishra</span>
+          <span class="creator-handle">@ratnakarcontent</span>
+        </div>
+      </div>
+      <div class="badge-tag">💈 SHOP CONCEPT</div>
+    </div>
+
+    <div class="services-strip">
+      <span>💼 <b>Want this done for you?</b> I set it up for your business.</span>
+      <span><a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · <a href="tel:+919336581132">📞 +91 93365 81132</a></span>
+    </div>
+
+    <div class="hero-section">
+      <h1 class="doc-title">CUTTING: THE FULL SALON PLAN</h1>
+      <p class="doc-subtitle">Everything from the reel in one place: the AI prompt to see haircuts on your own photo, the shop design, the chair with no mirror, the first month cost sheet and ten reel ideas. CUTTING is a concept, not a running salon: change the name and make it yours.</p>
+    </div>
+
+    <div class="sections-container">
+      
+    <div class="section-card">
+      <div class="section-heading">Try 5 haircuts on your own photo</div>
+      <ul class="bullets-list">
+        <li>You do not need a salon for this one. Open an AI tool that can edit photos (Gemini or ChatGPT), upload <b>one clear front photo</b>, and paste this:</li>
+        <li><pre class="prompt">Use my photo as the reference. Make five head and shoulder portraits of me side by side in one row with equal gaps.
+Keep my face exactly the same in all five: same face shape, eyes, nose, skin tone, beard, age and expression. Change only the hair.
+Left to right:
+one: buzz cut
+two: side part with a low fade
+three: textured quiff
+four: long curly top with an undercut
+five: slick back
+Same plain grey background, same soft daylight, same size and height for all five. Realistic hair that could really grow from my hairline. No text, no logo, do not make me look younger or slimmer.</pre></li>
+        <li>Photo tips: daylight, face straight, no cap, no filter, ears and hairline visible.</li>
+        <li>Picked one? This second prompt gives you what to say to your barber:</li>
+        <li><pre class="prompt">Use my photo as the reference. Keep my face exactly the same. Change only my hair to: [HAIRCUT NAME].
+Show me from the front, from the side and from the back, three photos in one row, plain grey background, soft daylight.
+Below the picture, write in simple words what I should tell my barber: length on top, length on the sides, type of fade, neckline, and how to style it at home.</pre></li>
+        <li><b>Be honest about the result:</b> it is a preview, not a promise. AI can give you thicker hair than you really have, so show the picture to your barber and ask, "Is this possible with my hair?"</li>
+        <li>If the face changes, write: <b>"The face is different. Use my original photo again and change only the hair."</b></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">The idea in one minute</div>
+      <ul class="bullets-list">
+        <li>Every street has a salon, and they all have the same board. So this one has <b>no board</b>: the shop is a face, and its hair changes every Sunday.</li>
+        <li>People come back to see the new hairstyle. That gives you <b>a fresh video every week</b> without buying an ad.</li>
+        <li>Inside, AI removes the fear of a bad haircut, and one chair turns a haircut into a game between friends.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Shop design</div>
+      <ul class="bullets-list">
+        <li><b>The face:</b> hollow fibreglass on a steel frame, made by a fabricator who builds statues or large signs. It must be fixed to the building by someone who checks the load and the wind, in writing.</li>
+        <li><b>The hair:</b> real grass grows slowly and will not turn into spikes in one week. Use real grass in shallow trays on the top, and <b>clip-on panels of artificial grass</b> for the big styles.</li>
+        <li><b>Water:</b> real grass needs a waterproof layer and a drain pipe, or your ceiling will leak.</li>
+        <li><b>The Sunday haircut:</b> do it before the street gets busy. Use a proper platform or scaffold with a safety belt and keep people away from below. The big scissors are only for the video.</li>
+        <li><b>The door is the mouth.</b> Keep it wide enough for a wheelchair, with no step if you can.</li>
+        <li><b>Before you order anything:</b> written permission from the owner of the building, and ask your municipal office about the front, the trade licence and shop registration. Rules differ from city to city.</li>
+        <li>Want to see your own version first?</li>
+        <li><pre class="prompt">Design a small hair salon whose whole front is one giant friendly face, photorealistic, front view, vertical image.
+Smooth skin-coloured fibreglass face, big glossy eyes, green grass as the hair, thick grass eyebrows and a grass moustache. The mouth is the arched entrance door with warm light inside. A red, white and blue barber pole on each side. String lights above the street, early evening, real Indian market street.
+A barber in a green apron stands on a ladder and trims the grass hair with large scissors. Three people below look up and take photos. No sign board and no text anywhere.</pre></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">The AI mirror, the simple way</div>
+      <ul class="bullets-list">
+        <li>You do not need an expensive smart mirror to start. <b>A tablet on a stand next to a normal mirror</b> does the same job.</li>
+        <li>Take one photo of the customer, paste the first prompt, show the five haircuts, let them choose, then start cutting.</li>
+        <li><b>Ask before you take the photo</b>, tell them it goes to an AI tool, and delete it after the haircut. Never post it without a yes.</li>
+        <li>Keep a printed page with five popular haircuts ready for the days when the internet is slow.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">The chair with no mirror: rules that work</div>
+      <ul class="bullets-list">
+        <li>The friend may choose only from <b>a list your barber has approved</b> for that hair type. No shaved words, no joke haircuts.</li>
+        <li>Before you start, the customer says on video: <b>"My friend picks, and I am fine with it."</b> Anyone can stop at any time.</li>
+        <li>The haircut is free, so limit it: one free chair, only on Sunday, booking in advance.</li>
+        <li>Adults only for this game. For a child, the parent chooses and the mirror stays.</li>
+        <li>The friend films the reveal, posts it and tags the next friend. <b>That tag is what you are paying for with the free haircut.</b></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">First month cost sheet</div>
+      <ul class="bullets-list">
+        <li>Rent and salary are different in every city, so a number from me would be a guess. <b>Fill in your own.</b></li>
+        <li><b>You pay once:</b> shop deposit · the giant face · grass and drainage · chairs, mirrors, wash basin · tablet · tools · licence.</li>
+        <li><b>You pay every month:</b> rent · staff · products · electricity and water · laundry · grass care · repairs.</li>
+        <li><b>The example from the reel:</b> ₹200 × 35 people = ₹7,000 in a day. For thirty days that is ₹2,10,000. <b>This is sales, not profit</b>, and only if 35 people really pay every single day. That needs about three busy chairs. Free haircuts are not in this sum.</li>
+        <li>Let AI do the sum with your numbers:</li>
+        <li><pre class="prompt">I want to open a small salon in [CITY, AREA]. I am a beginner, so use simple words.
+
+My numbers:
+- shop rent for one month: [Rs], deposit: [Rs]
+- giant face for the front, made by a local fabricator: [Rs]
+- grass, waterproofing and drainage: [Rs]
+- chairs, mirrors, wash basin, lights: [Rs]
+- tablet or screen for the AI mirror: [Rs]
+- tools: clippers, scissors, steriliser, towels, capes: [Rs]
+- staff salary for one month: [Rs], electricity and water: [Rs]
+- products for one month: [Rs]
+- price of one haircut: [Rs], product cost for one haircut: [Rs]
+- haircuts I can really do in one day: [NUMBER], free haircuts in one week: [NUMBER]
+
+Do this:
+Make two lists: money I spend only once, and money I spend every month.
+Show my sales, my costs and what is left for one month, line by line.
+Tell me how many haircuts a day I must do just to not lose money.
+Then show the same thing with half the customers.
+List what is missing in my numbers. Do not invent local prices: if you need one, tell me whom to ask.</pre></li>
+        <li><b>Test before you spend:</b> stand near the shop on a weekday and on a Sunday and count the people who walk past in one hour. Then ask the salons nearby what a haircut costs.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Hygiene customers can see</div>
+      <ul class="bullets-list">
+        <li>A new blade for every customer, opened in front of them.</li>
+        <li>Clean cape and towel for every person. Combs and scissors go into disinfectant between two haircuts.</li>
+        <li>Hair colour: do a small skin test two days before, and follow the instructions on the pack.</li>
+        <li>Put the clean tools where the camera can see them. It is good hygiene and good content.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Ten reel ideas for the salon</div>
+      <ul class="bullets-list">
+        <li><b>Sunday haircut:</b> the shop gets its new hairstyle, start to end in fast motion.</li>
+        <li><b>Vote:</b> two hairstyles for the shop, the comments decide.</li>
+        <li><b>My friend picked this:</b> only the reaction, the haircut comes at the end.</li>
+        <li><b>AI against reality:</b> the AI preview next to the finished haircut.</li>
+        <li><b>Five haircuts, one face:</b> which one would you choose?</li>
+        <li><b>Father and son</b> pick for each other.</li>
+        <li><b>The first haircut in a year:</b> one patient customer, one big change.</li>
+        <li><b>The sound:</b> scissors and clippers, very close, no music.</li>
+        <li><b>What to tell your barber</b> for one haircut, in twenty seconds.</li>
+        <li><b>One day in numbers:</b> haircuts done, free ones given, the real total.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Already run a salon? Get it a website</div>
+      <ul class="bullets-list">
+        <li>The website in the reel is something I really build: your haircuts and prices, photos of your work, your location and a button that opens a booking message on WhatsApp.</li>
+        <li>Send me the name of your salon, your price list and a few photos: <b>WhatsApp 93365 81132</b> or <a href="https://ratnakarmishra.in/services" style="color:skyblue">ratnakarmishra.in/services</a></li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+    </div>
+
+    <div class="services-card">
+      <div class="label">💼 Done-for-you services</div>
+      <div class="title">Don't want to set this up yourself?</div>
+      <div class="text">I set it up for you: Meta &amp; Google ads, AI automation, auto-DM, Shopify stores and checkouts, websites, and 1:1 help calls. Pay online, no passwords needed, WhatsApp reply within 30 minutes.</div>
+      <div class="row">
+        <a class="btn" href="https://ratnakarmishra.in/services">See services &amp; prices → ratnakarmishra.in/services</a>
+        <a class="phone" href="tel:+919336581132">📞 +91 93365 81132</a>
+      </div>
+    </div>
+
+    <div class="checklist-card">
+      <div class="checklist-heading">⚡ Action Checklist</div>
+      <div class="checklist-items">
+        
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>AI haircut prompt tried on your own photo</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Name chosen, trademark and Instagram handle checked</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>People counted outside the shop on a weekday and a Sunday</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Written permission from the owner for the front of the building</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Municipal office asked about licence and the giant face</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Cost sheet filled in, and also with half the customers</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>List of approved haircuts ready for the chair with no mirror</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>First Sunday haircut of the shop recorded</div>
+    </div>
+  
+      </div>
+    </div>
+
+    <div class="takeaway-card">
+      <div class="takeaway-label">💡 Key Takeaway</div>
+      <div class="takeaway-text">Do not copy the face. Copy the thinking: give people a reason to look up every week, take away their biggest fear, and let their friends bring the next customer.</div>
+    </div>
+
+    <div class="video-cta-card">
+      <div class="video-cta-text">
+        <span>📺</span>
+        <span>Watch the complete in-depth video breakdown:</span>
+      </div>
+      <a href="https://www.youtube.com/@ratnakarmishra06" class="video-cta-link">Watch on YouTube</a>
+    </div>
+
+    <div class="footer-bar">
+      <span>@ratnakarcontent · YouTube: Ratnakar Mishra Digital Marketing</span>
+      <span>Services: <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</span>
+    </div>
+  </div>
+  <div class="download-bar"><a href="https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/pdf/cutting-salon-plan">⬇️ Download PDF</a><a class="svc" href="https://ratnakarmishra.in/services">💼 My services</a></div>
+</body>
+</html>
