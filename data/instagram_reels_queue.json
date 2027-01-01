@@ -2094,5 +2094,26 @@
     "publishedMediaId": "18117714998608430",
     "permalink": "https://www.instagram.com/reel/DhnCQzgKngk/",
     "publishedAt": "2026-12-31T10:42:44.385Z"
+  },
+  {
+    "id": 81,
+    "title": "PLOT 3D: this house does not exist; an empty plot that nobody buys gets a 3D video, and buyers ask for the keys",
+    "caption": "This house does not exist 🏠 You are looking at an empty plot.\n\nBuyers come to a plot, see only dirt and say \"let me think\". Then nobody calls. The plot is not the problem. They just cannot see the home yet.\n\nSo show it to them. Walls come up from the ground, the lights turn on in the evening, and the camera walks in: hall, kitchen, kids' room. One 3D video, sent on WhatsApp.\n\nDo you have a plot, a flat or a project? Send me just 2 things:\n📸 A photo of the site\n📐 The floor plan\n\n💬 WhatsApp: +91 93365 81132\n🌐 ratnakarmishra.in/services\n\n(Sharma ji is a made-up example, and this whole reel is made in 3D. In your video we show only what you are really going to build.)\n\nAt which second did you find the problem? 👇\n\n#Reels #RealEstate #RealEstateMarketing #3DAnimation #PropertyVideo #Builders",
+    "scheduledTimeIST": "01-01-2027 11:12:00 IST",
+    "scheduledDate": "01-01-2027",
+    "scheduledTime": "11:12:00",
+    "localVideoPath": "../Main Channel Video/reels/3_final/claude/realestate_3d_v1.mp4",
+    "localCoverPath": "data/shorts/realestate_3d_cover.jpg",
+    "videoUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-3d/realestate_3d_v1.mp4?v=1",
+    "coverUrl": "https://github.com/ratnakarmishrajsp/youtube-automation-agent/releases/download/reel-realestate-3d/realestate_3d_cover.jpg?v=1",
+    "containerId": "17919676431570332",
+    "status": "PUBLISHED",
+    "isAiGenerated": true,
+    "manifest": "data/reels/2026-12-29-realestate-3d.json",
+    "createdAt": "2027-01-01T05:43:40.698Z",
+    "attempts": 1,
+    "publishedMediaId": "18040863071856279",
+    "permalink": "https://www.instagram.com/reel/DhpE-UCpEdM/",
+    "publishedAt": "2027-01-01T05:43:53.878Z"
   }
 ]
