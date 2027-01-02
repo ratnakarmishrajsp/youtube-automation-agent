@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { padding: 18px 16px 96px; font-size: 16px; }
+    .page-container { max-width: 680px; }
+    .download-bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+      background: rgba(10, 15, 29, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.12); text-align: center; }
+    .download-bar { display: flex; justify-content: center; gap: 10px; }
+    .download-bar a { display: inline-block; flex: 1; max-width: 260px; padding: 14px 12px; border-radius: 12px;
+      background: #00FF66; color: #0A0F1D; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; text-decoration: none; }
+    .download-bar a.svc { background: #F4B740; }
+    @media (max-width: 600px) {
+      body { font-size: 15.5px; }
+      .header-banner { flex-wrap: wrap; gap: 10px; }
+    }
+  </style>
+  <title>FIVE VILLAGE BUSINESSES: THE FULL PLAN - Ratnakar Mishra Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm 14mm 16mm 14mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: #0A0F1D;
+      color: #E2E8F0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.6;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page-container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header-banner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 22px;
+    }
+    .creator-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .creator-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00FF66 0%, #38BDF8 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      color: #0A0F1D;
+      font-size: 16px;
+    }
+    .creator-info {
+      display: flex;
+      flex-direction: column;
+    }
+    .creator-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFFFFF;
+      letter-spacing: -0.3px;
+    }
+    .creator-handle {
+      font-size: 11px;
+      color: #38BDF8;
+      font-weight: 600;
+    }
+    .badge-tag {
+      background: rgba(0, 255, 102, 0.12);
+      border: 1px solid #00FF66;
+      color: #00FF66;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-section {
+      background: linear-gradient(145deg, rgba(20, 30, 55, 0.7) 0%, rgba(10, 15, 29, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 100%;
+      background: #00FF66;
+    }
+    .doc-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      letter-spacing: -0.5px;
+    }
+    .doc-subtitle {
+      color: #94A3B8;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+    .section-card {
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .section-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #FFE600;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      letter-spacing: -0.2px;
+    }
+    .section-heading::before {
+      content: '■';
+      color: #00FF66;
+      font-size: 11px;
+    }
+    /* copy-paste prompt blocks inside a bullet */
+    pre.prompt { white-space: pre-wrap; word-break: break-word; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px; padding: 14px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.55; color: #E2E8F0; margin: 4px 0 10px; }
+    .bullets-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .bullets-list li {
+      position: relative;
+      padding-left: 20px;
+      color: #CBD5E1;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .bullets-list li::before {
+      content: '👉';
+      position: absolute;
+      left: 0;
+      top: 0px;
+      font-size: 12px;
+    }
+    .checklist-card {
+      background: rgba(16, 32, 28, 0.75);
+      border: 1px solid rgba(0, 255, 102, 0.3);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      page-break-inside: avoid;
+    }
+    .checklist-heading {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 14.5px;
+      color: #00FF66;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .checklist-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: #F1F5F9;
+    }
+    .check-box {
+      min-width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: #00FF66;
+      color: #0A0F1D;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 900;
+      margin-top: 2px;
+    }
+    .takeaway-card {
+      background: linear-gradient(135deg, rgba(255, 230, 0, 0.08) 0%, rgba(56, 189, 248, 0.08) 100%);
+      border: 1px solid #FFE600;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .takeaway-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 11.5px;
+      color: #FFE600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+    .takeaway-text {
+      font-size: 13.5px;
+      color: #FFFFFF;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .video-cta-card {
+      background: #0F172A;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      page-break-inside: avoid;
+    }
+    .video-cta-text {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 13.5px;
+      color: #38BDF8;
+    }
+    .video-cta-link {
+      background: #38BDF8;
+      color: #0A0F1D;
+      padding: 7px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    /* His services (12 Nov 2026: "guide mein services ka link har jagah"): a strip under the header,
+       a line at the end of every section, a card before the checklist and the footer. */
+    .services-strip {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(244, 183, 64, 0.1); border: 1px solid rgba(244, 183, 64, 0.55); border-radius: 12px;
+      padding: 10px 16px; margin-bottom: 18px; font-size: 13px; color: #FDE9B8; page-break-inside: avoid;
+    }
+    .services-strip b { color: #F4B740; }
+    .services-strip a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .section-services {
+      margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(244, 183, 64, 0.35);
+      font-size: 12.5px; color: #CBD5E1;
+    }
+    .section-services a { color: #F4B740; font-weight: 700; text-decoration: none; }
+    .services-card {
+      background: linear-gradient(135deg, rgba(244, 183, 64, 0.14) 0%, rgba(15, 23, 42, 0.9) 70%);
+      border: 1px solid #F4B740; border-radius: 12px; padding: 18px 20px; margin-bottom: 16px; page-break-inside: avoid;
+    }
+    .services-card .label { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 12px; color: #F4B740; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 6px; }
+    .services-card .title { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 18px; color: #FFFFFF; margin-bottom: 8px; }
+    .services-card .text { font-size: 13px; color: #CBD5E1; line-height: 1.55; margin-bottom: 12px; }
+    .services-card .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .services-card .btn { display: inline-block; background: #F4B740; color: #0A0F1D; padding: 9px 16px; border-radius: 8px; text-decoration: none;
+      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 13px; }
+    .services-card .phone { color: #F4B740; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .footer-bar a { color: #F4B740; text-decoration: none; font-weight: 600; }
+    .footer-bar {
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: #64748B;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-container">
+    <div class="header-banner">
+      <div class="creator-brand">
+        <div class="creator-avatar">R</div>
+        <div class="creator-info">
+          <span class="creator-name">Ratnakar Mishra</span>
+          <span class="creator-handle">@ratnakarcontent</span>
+        </div>
+      </div>
+      <div class="badge-tag">🌾 VILLAGE GUIDE</div>
+    </div>
+
+    <div class="services-strip">
+      <span>💼 <b>Want this done for you?</b> I set it up for your business.</span>
+      <span><a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · <a href="tel:+919336581132">📞 +91 93365 81132</a></span>
+    </div>
+
+    <div class="hero-section">
+      <h1 class="doc-title">FIVE VILLAGE BUSINESSES: THE FULL PLAN</h1>
+      <p class="doc-subtitle">The same list as in the reel, in the same order. For each one: how to start, what to charge, and the first message to send, in simple words. The prices in the reel are what other people really ask. They are not a promise of income for you. Every price and rule has its source next to it, so check it again before you start.</p>
+    </div>
+
+    <div class="sections-container">
+      
+    <div class="section-card">
+      <div class="section-heading">First: pick only one</div>
+      <ul class="bullets-list">
+        <li>All 5 ideas have one thing in common: <b>the thing is already there, and it is normal for you. For a person from the city it is special.</b></li>
+        <li><b>You have cows or buffaloes:</b> start with the havan kit.</li>
+        <li><b>Your wall can be seen from a road:</b> start with the wall. It costs the least.</li>
+        <li><b>You grow mustard, sunflowers or marigolds near a road:</b> the photo field, but only in the flowering weeks.</li>
+        <li><b>You live two hours or less from a big city:</b> the village day.</li>
+        <li><b>You have mango trees:</b> rent them out. Sell them before the flowers come, not after.</li>
+        <li><b>Do one idea for thirty days.</b> If nobody pays in thirty days, change the message or the price first, then the idea.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Part one: the havan kit</div>
+      <ul class="bullets-list">
+        <li><b>What others do:</b> on Flipkart, one pack of 15 cow dung cakes was listed at ₹110 when we looked. The price changes with offers. <i>Source: <a href="https://www.flipkart.com/diksha-15-pcs-pure-cow-dung-cakes-gobar-upla/p/itma2faf59eef7cc" style="color:skyblue">the listing</a></i></li>
+        <li>That is about seven rupees for a cake, and then come the box, the delivery and the fee of the website. <b>So do not sell one cake. Sell the whole havan in one box.</b></li>
+        <li><b>How to start:</b> make small, thin cakes, all the same size. Dry them in full sun until they are light and do not smell. A wet cake gets mould on the way.</li>
+        <li>Put in what one havan needs: cakes, thin wood sticks, camphor, a little dhoop, cotton wicks. Ask your own pandit what is missing.</li>
+        <li>Let AI make the name:</li>
+        <li><pre class="prompt">I make a havan kit in my village in [DISTRICT, STATE]. In the box: [NUMBER] cow dung cakes, [LIST: wood sticks, ghee, camphor, dhoop, cotton wicks].
+Give me ten short brand names. Easy to say in Hindi, easy to spell in English, warm, not the name of a god or of a temple.
+Then write for the best three: one line for the front of the box, and a short description for an online shop. Only say what is really in the box. No health claims.</pre></li>
+        <li>The label (Gemini or ChatGPT). Check the spelling letter by letter before you print:</li>
+        <li><pre class="prompt">Design a front label for a small gift box. White background, one strong red, black text.
+Brand name: [NAME]. Below it: "Havan kit from our village". One simple drawing: a hand print on a round dung cake.
+Clean, lots of empty space, no gods, no temples, no extra text. Flat front view, ready to print.</pre></li>
+        <li>The photo. Take a real one in daylight first:</li>
+        <li><pre class="prompt">This is a real photo of my box. Keep the box, the label and everything inside exactly as they are. Do not add any item.
+Only change the surroundings: plain light background, soft morning light, a little shadow under the box. Sharp, natural, like a photo in an online shop.</pre></li>
+        <li><b>What to charge:</b> add up everything in the box, the box itself, and your time. Double it for a shop that buys many. Add delivery when you send it. Look at what similar kits cost online on the same day.</li>
+        <li><b>Who buys first:</b> puja shops and pandits in the nearest town. Not a website. Five shops, one free box each.</li>
+        <li>The first message:</li>
+        <li><pre class="prompt">Hello! I make havan kits in our village. Everything for one havan is in one box: [NUMBER] dried cow dung cakes, [LIST].
+One box is [PRICE]. For [NUMBER] boxes or more it is [PRICE].
+Can I bring you one box this week, so you can see it? I do not need money for the first one.</pre></li>
+        <li>In Hindi:</li>
+        <li><pre class="prompt">Namaste! Hum gaon mein poori havan kit banate hain. Ek hi dibbe mein sab kuch: [NUMBER] sookhe uple, [LIST].
+Ek dibba [PRICE] ka hai. [NUMBER] ya zyada lenge to [PRICE] ka padega.
+Kya main is hafte ek dibba dikhane la sakta hoon? Pehle dibbe ke paise nahi chahiye.</pre></li>
+        <li><b>On the packet:</b> a packed product for shops needs your name and address, what it is, how much is inside, the price with tax, the month and year, and a phone number for complaints. <i>Source: <a href="https://consumeraffairs.nic.in/organisation-and-units/division/legal-metrology/updated-package-commodity-rule" style="color:skyblue">Department of Consumer Affairs</a></i> Ask the Legal Metrology office of your district what else you need before you sell to many shops.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Part two: the wall</div>
+      <ul class="bullets-list">
+        <li><b>What others say:</b> Aaj Tak worked it out with an example: 500 square feet at five rupees a foot is about ₹2,500. The same report says there is <b>no official rate</b>. In villages it can be only one to three rupees a foot, and sometimes the company only paints your house for free. <i>Source: <a href="https://www.aajtak.in/information/story/wall-painting-advertisement-cost-in-india-tedu-dskc-2645131-2026-09-18" style="color:skyblue">Aaj Tak, September</a></i></li>
+        <li>So there are two ways. <b>Rent the bare wall</b> to an advertising company, and take what they offer. Or <b>sell the finished ad</b> to a shop nearby. The second one is more work, but you set the price.</li>
+        <li><b>How to start:</b> visit 5 shops within a few kilometres: sweets, mobile repair, coaching, clinic, tractor parts. Take about ten photos of the wall first, from the road, in the morning and in the evening.</li>
+        <li>Show them the wall with their name on it before you paint anything:</li>
+        <li><pre class="prompt">This is a photo of a real wall. Show how it will look with a painted ad. Keep the wall, the bricks, the road and the light exactly the same.
+Paint on the wall: red background, white letters, "[NAME OF THE SHOP]", below it "[DISTANCE]" and an arrow to the [RIGHT OR LEFT]. Leave an empty white square on the right side for a QR code.
+It must look painted by hand on bricks, not like a printed banner.</pre></li>
+        <li><b>The QR code:</b> open WhatsApp Business, copy the short link of the shop, and turn it into a QR code with any free QR tool. Print it on a metal or plastic sheet and screw it on the wall. A painted code often does not scan.</li>
+        <li>Test it with two different phones from the other side of the road. <b>It must be big: people stand far away.</b></li>
+        <li><b>What to charge:</b> first ask a painter for his price with paint. Then add your wall for the months. Example: if the painter takes [PRICE], ask that plus ₹2,500. For a longer time give a better price.</li>
+        <li>The first message:</li>
+        <li><pre class="prompt">Hello! I have a wall on [ROAD], [DISTANCE] from your shop. Everyone who drives into the village sees it.
+I can paint your shop name there, big, with an arrow and a QR code. People scan it and WhatsApp opens with your number.
+Price: [PRICE] for [NUMBER] months, paint and painter included. If the colour gets dirty, I clean it.
+Here is a photo of the wall, and a picture of how it will look. Shall I keep it for you?</pre></li>
+        <li>In Hindi:</li>
+        <li><pre class="prompt">Namaste! [ROAD] par meri ek deewar hai, aapki dukaan se [DISTANCE] door. Gaon aane wala har aadmi usko dekhta hai.
+Main us par aapki dukaan ka naam bada sa paint karwa dunga, teer aur QR code ke saath. Log scan karenge to seedha aapka WhatsApp khulega.
+Daam: [PRICE], [NUMBER] mahine ke liye. Paint aur painter isi mein hai.
+Deewar ki photo bhej raha hoon, aur kaisa dikhega wo bhi. Aapke liye rakh loon?</pre></li>
+        <li><b>Only on a wall that belongs to you, or with the written yes of the owner.</b> Never on a school, a temple, a government wall or next to a highway without permission. Ask the panchayat what is allowed in your village.</li>
+        <li>No ads for alcohol, tobacco, betting or miracle medicine.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Part three: the photo field</div>
+      <ul class="bullets-list">
+        <li><b>What others do:</b> around Gundlupet in Karnataka, a farmer told The Hans India that they take ₹20 to ₹30 from each tourist for photos in the sunflowers. Some ask for more. <i>Source: <a href="https://www.thehansindia.com/karnataka/chamarajanagar-selfie-craze-of-people-gives-extra-income-to-sunflower-farmers-700059" style="color:skyblue">The Hans India</a></i> Newer reports say the price is different from field to field. <i>Source: <a href="https://www.onmanorama.com/travel/outside-kerala/2026/07/27/sunflowers-gundlupet-ticket-charges-timings-things-to-know.html" style="color:skyblue">Onmanorama</a></i></li>
+        <li><b>That place is on a tourist road.</b> If nobody drives past your field, you must bring the people with videos.</li>
+        <li><b>How to start:</b> cut one narrow path through the flowers and one small round place at the end. The rest of the crop stays safe.</li>
+        <li>Put one nice thing there: a rope cot, a red door frame, an old cycle. People take the photo that they have seen before.</li>
+        <li>Post one short video every morning in the flowering weeks. Put the exact place on Google Maps, with the name of the field.</li>
+        <li>The board at the entrance:</li>
+        <li><pre class="prompt">PHOTOS IN THE FLOWER FIELD
+₹20 for each person. Small children free.
+Please walk only on the path. Do not pick the flowers.
+Open from sunrise to sunset. Pay here: [UPI QR CODE]</pre></li>
+        <li><b>What to charge:</b> ₹20 to start. ₹30 on Sundays. Wedding photographers pay for two hours of peace, so give them their own price.</li>
+        <li>The message for photographers and reel makers in the next town:</li>
+        <li><pre class="prompt">Hello! Our [FLOWER] field near [VILLAGE] is in full bloom until about [DATE].
+You can take photos and videos here: ₹20 for each person. For a wedding shoot or a reel shoot with a camera team it is [PRICE] for two hours, and nobody else is in that part of the field.
+Parking, drinking water and a place to change clothes are there. Which morning suits you?</pre></li>
+        <li><b>Never let people in right after spraying.</b> Write the day of the last spray on the board. Look for snakes, wells and open wires on the path. Bees like flowers too, so warn people with an allergy.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Part four: one village day</div>
+      <ul class="bullets-list">
+        <li><b>What others do:</b> in Maharashtra, Pandurang Taware made this a real business near Baramati. The Better India wrote about a one day village visit for ₹1,000 a person with food. <i>Source: <a href="https://www.thebetterindia.com/272052/agritourism-maharasthra-farmer-agriculture-tourists-earn-money-successful-farm-stays/" style="color:skyblue">The Better India</a></i> The article is a few years old, so the price today may be different.</li>
+        <li><b>How to start:</b> invite two families you know, for free. Let them write down what was good and what was not. Ask if you may use their photos.</li>
+        <li>You need four things before anything else: <b>a clean toilet, clean drinking water, shade, and a place to change clothes.</b> City people forgive everything else.</li>
+        <li>Do not build anything. The rope cot, the clay stove and the tube well are the reason they come.</li>
+        <li><b>What to charge:</b> count the food, the helpers, the fuel and your own day. ₹1,000 is a fair start only if the food is good and there is a plan for the whole day.</li>
+        <li>Take half of the money before the visit. Otherwise you cook for people who do not come.</li>
+        <li>The first message:</li>
+        <li><pre class="prompt">Hello! Come and live one day like we do.
+
+[TIME] tea on the rope cot
+[TIME] walk through the fields, feed the buffalo
+[TIME] food from the clay stove: [MENU]
+[TIME] bath at the tube well
+[TIME] tea, and home
+
+₹1,000 for each adult, food included. Children: [PRICE]. We take only [NUMBER] guests a day.
+Please tell me: how many people, which date, and what you do not eat.</pre></li>
+        <li>In Hindi:</li>
+        <li><pre class="prompt">Namaste! Ek din hamare gaon mein bitaiye.
+
+[TIME] khaat par chai
+[TIME] khet ki sair, bhains ko chaara
+[TIME] choolhe ka khana: [MENU]
+[TIME] tubewell mein nahana
+[TIME] chai, aur wapas ghar
+
+Ek bade ka ₹1,000, khana isi mein hai. Bachche: [PRICE]. Din mein sirf [NUMBER] mehmaan.
+Bas ye bata dijiye: kitne log, kaunsi taareekh, aur kya nahi khaate.</pre></li>
+        <li><b>Food:</b> if you sell food, you need at least the FSSAI basic registration. The fee is about one hundred rupees a year, and it is done online. <i>Source: <a href="https://chambers.com/articles/fssai-raises-turnover-limits-for-food-business-registration-and-licensing" style="color:skyblue">FSSAI rules explained</a>, <a href="https://foscos.fssai.gov.in/" style="color:skyblue">FSSAI portal</a></i></li>
+        <li><b>Guests who stay the night</b> are a different business. Your state has homestay rules and a registration for that. Ask the tourism department first.</li>
+        <li><b>Safety:</b> no children alone at the tube well or the pond. Switch off loose wires. Keep a first aid box and the number of the nearest hospital on the wall.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Part five: rent a mango tree</div>
+      <ul class="bullets-list">
+        <li><b>What others do:</b> Rent A Tree, a company from Kochi, starts at about ₹10,300 for one tree and one season. The smallest package gives thirty to fifty kilos. Customers get photos and videos of their tree. <i>Source: <a href="https://www.siasat.com/rent-a-mango-tree-this-summer-how-to-get-90-kg-of-fruit-at-home-3437144/" style="color:skyblue">Siasat</a>, <a href="https://yourstory.com/2026/03/rent-mango-tree-startup-india-digital-farming-model" style="color:skyblue">YourStory</a></i></li>
+        <li><b>They sell Alphonso, a famous and expensive mango, and they have packing and delivery.</b> Your first price will be lower, and that is fine.</li>
+        <li><b>How to start:</b> choose only 5 healthy trees this year. Give each one a number. Write down how many kilos each tree gave last season.</li>
+        <li>Paint a white board for each tree. Under it, leave space for a name. Hang it with a rope. <b>Never use nails in the trunk.</b></li>
+        <li><b>What to charge:</b> usual kilos of the tree, times the price of the same mango in the city. Add the boxes, the transport and your photos. Compare it with what the trader pays you for the whole tree.</li>
+        <li><b>When to sell:</b> in winter, before the flowers. Then the customer waits with you, and that is the nice part.</li>
+        <li>First ask people who left your village and live in the city. They miss this tree already.</li>
+        <li>The first message:</li>
+        <li><pre class="prompt">Hello! This season you can rent your own mango tree in our orchard in [VILLAGE].
+
+- Your name hangs on the tree
+- You get photos on WhatsApp from the first flower to the ripe fruit
+- All the mangoes of your tree come to your door, usually [NUMBER] to [NUMBER] kilos
+- Variety: [NAME]. Price for the season: [PRICE], delivery in [CITY] included
+
+If the tree gives less than [NUMBER] kilos, I fill your box from my other trees.
+I have only [NUMBER] trees for rent this year. Whose name shall I write on the board?</pre></li>
+        <li>Write it down, one page is enough. Both sign:</li>
+        <li><pre class="prompt">Tree number: [NUMBER]     Name on the board: [NAME]
+Season: from [DATE] to [DATE]     Price: [PRICE], paid on [DATE]
+The customer gets all fruit from this tree. The tree and the land stay mine.
+Smallest amount: [NUMBER] kilos. If the tree gives less, the rest comes from my other trees.
+If a storm or a disease destroys the whole crop: [MONEY BACK, or HALF MONEY BACK].
+Photos: [NUMBER] times a month. Delivery: [NUMBER] boxes, in [MONTH].
+Signed: [BOTH NAMES, DATE]</pre></li>
+        <li>Photos that people love: the first flower, the small green mango, the rain, the first yellow one, the basket. <b>Always the same tree, with the board in the picture.</b></li>
+        <li><b>Be honest when the fruit falls in a storm.</b> Send the photo on the same day. Most customers stay if they hear it from you first.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Your first ad on your phone</div>
+      <ul class="bullets-list">
+        <li>First post three videos without any ad: the thing, your hands at work, one happy customer. Use the one that people watch to the end.</li>
+        <li>Then put a small budget behind that one video on Instagram or Facebook. <b>Goal: messages on WhatsApp.</b></li>
+        <li><b>People:</b> for the wall and the field, only your own area. For the village day, the nearest big city. For the kit and the tree, cities where people from your district live.</li>
+        <li>Say the price in the video. You get fewer messages, but better ones.</li>
+        <li>Answer in the first ten minutes. In the evening, most people write to three sellers and buy from the first who answers.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+
+    <div class="section-card">
+      <div class="section-heading">Before you start: rules and tax</div>
+      <ul class="bullets-list">
+        <li><b>Write down every rupee</b> that comes in and goes out, from the first day. One notebook is enough.</li>
+        <li>Ask a tax adviser near you about GST before you sell to other states or sell on a big website. The rules there are stricter than for a small shop in your own village.</li>
+        <li>If the land, the wall or the tree belongs to the whole family, ask everybody first. In writing is better.</li>
+        <li>If you use AI pictures, say so, and show the real thing too. The picture must not promise more than the box.</li>
+        <li>This is general information, not legal or tax advice.</li>
+      </ul>
+      <div class="section-services">💼 Want this step done for you? <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</div>
+    </div>
+  
+    </div>
+
+    <div class="services-card">
+      <div class="label">💼 Done-for-you services</div>
+      <div class="title">Don't want to set this up yourself?</div>
+      <div class="text">I set it up for you: Meta &amp; Google ads, AI automation, auto-DM, Shopify stores and checkouts, websites, and 1:1 help calls. Pay online, no passwords needed, WhatsApp reply within 30 minutes.</div>
+      <div class="row">
+        <a class="btn" href="https://ratnakarmishra.in/services">See services &amp; prices → ratnakarmishra.in/services</a>
+        <a class="phone" href="tel:+919336581132">📞 +91 93365 81132</a>
+      </div>
+    </div>
+
+    <div class="checklist-card">
+      <div class="checklist-heading">⚡ Action Checklist</div>
+      <div class="checklist-items">
+        
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>One idea picked, not all of them</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Three real photos taken in daylight</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Price counted with my own time in it</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>First message sent to ten people</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>The first yes, in writing</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Owner, family and panchayat asked</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>Food registration done, if I serve food</div>
+    </div>
+  
+
+    <div class="checklist-item">
+      <div class="check-box">✓</div>
+      <div>First customer asked for a photo and two honest sentences</div>
+    </div>
+  
+      </div>
+    </div>
+
+    <div class="takeaway-card">
+      <div class="takeaway-label">💡 Key Takeaway</div>
+      <div class="takeaway-text">Everyone in your village has these things. The money goes to the person who cleans it, gives it a name and a price, and sends the first message.</div>
+    </div>
+
+    <div class="video-cta-card">
+      <div class="video-cta-text">
+        <span>📺</span>
+        <span>Watch the complete in-depth video breakdown:</span>
+      </div>
+      <a href="https://www.youtube.com/@ratnakarmishra06" class="video-cta-link">Watch on YouTube</a>
+    </div>
+
+    <div class="footer-bar">
+      <span>@ratnakarcontent · YouTube: Ratnakar Mishra Digital Marketing</span>
+      <span>Services: <a href="https://ratnakarmishra.in/services">ratnakarmishra.in/services</a> · +91 93365 81132</span>
+    </div>
+  </div>
+  <div class="download-bar"><a href="https://ratnakar-auto-dm.ratnakar-auto-dm.workers.dev/pdf/village-five-businesses">⬇️ Download PDF</a><a class="svc" href="https://ratnakarmishra.in/services">💼 My services</a></div>
+</body>
+</html>
